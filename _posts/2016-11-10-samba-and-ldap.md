@@ -53,7 +53,7 @@ or FreeNAS Samba Server
 
 This is what the slapd-config database/DIT looks like
 
-````
+```
 /etc/ldap/slapd.d/
     /etc/ldap/slapd.d/cn=config
     /etc/ldap/slapd.d/cn=config/cn=module{0}.ldif
@@ -68,12 +68,12 @@ This is what the slapd-config database/DIT looks like
     /etc/ldap/slapd.d/cn=config/olcDatabase={-1}frontend.ldif
     /etc/ldap/slapd.d/cn=config/olcDatabase={1}hdb.ldif
     /etc/ldap/slapd.d/cn=config.ldif
-````
+```
 
 ### Modifying/Populating Database
 Creating LDIF file like this:
 
-````
+```
 adn: ou=People,dc=example,dc=com
 objectClass: organizationalUnit
 ou: People
@@ -102,7 +102,7 @@ userPassword: johnldap
 gecos: John Doe
 loginShell: /bin/bash
 homeDirectory: /home/john
-````
+```
 
 Add the content
 
