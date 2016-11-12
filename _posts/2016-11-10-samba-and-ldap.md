@@ -106,11 +106,11 @@ homeDirectory: /home/john
 
 Add the content
 
-`` ldapadd -x -D cn=admin,dc=example,dc=com -W -f add_content.ldif ``
+``` ldapadd -x -D cn=admin,dc=example,dc=com -W -f add_content.ldif ```
 
 Check the result
 
-`` ldapsearch -x -LLL -b dc=example,dc=com 'uid=john' cn gidNumber ``
+``` ldapsearch -x -LLL -b dc=example,dc=com 'uid=john' cn gidNumber ```
 
 It's suggest to use [phpldapadmin](http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page){:target="*blank"}
 to handle LDAP database
