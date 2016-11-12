@@ -52,6 +52,7 @@ or FreeNAS Samba Server
 ### LDAP configure database structure
 
 This is what the slapd-config database/DIT looks like
+
 ````
 /etc/ldap/slapd.d/
     /etc/ldap/slapd.d/cn=config
@@ -71,6 +72,7 @@ This is what the slapd-config database/DIT looks like
 
 ### Modifying/Populating Database
 Creating LDIF file like this:
+
 ````
 adn: ou=People,dc=example,dc=com
 objectClass: organizationalUnit
@@ -101,6 +103,7 @@ gecos: John Doe
 loginShell: /bin/bash
 homeDirectory: /home/john
 ````
+
 Add the content
 
 `` ldapadd -x -D cn=admin,dc=example,dc=com -W -f add_content.ldif ``
