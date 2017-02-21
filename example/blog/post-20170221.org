@@ -1,0 +1,33 @@
+#+BEGIN_HTML
+---
+layout: page
+title: { { {title} } }
+tagline: Blogging the way you should
+categories: computers
+tags: web org-mode emacs org blog github bitbucket git
+---
+#+END_HTML
+* Hello World
+** Item
+*** sub-item
+* Table
+|---+---|
+|   | A |
+|---+---|
+| X | T |
+|---+---|
+| Y | Z |
+|---+---|
+
+
+
+#+BEGIN_HTML
+<img src=/assets/test.jpg />
+#+END_HTML
+##+BEGIN_LATEX
+#\includegraphics[width=0.8\textwidth]{images/YYYY-MM-DD-picture-name.jpg}
+##+END_LATEX
+
+
+
+
