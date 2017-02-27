@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+        <title>SF</title>
+        <description>SF - Yitao Yao</description>
+        <link></link>
+        <link></link>
+        <lastBuildDate>2017-02-28T00:31:30+08:00</lastBuildDate>
+        <pubDate>2017-02-28T00:31:30+08:00</pubDate>
+        <ttl>1800</ttl>
+
+
+        <item>
+                <title>建立使用org格式的github with jekyll</title>
+                <description>&lt;div id=&quot;outline-container-orga83bd5a&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orga83bd5a&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;1&lt;/span&gt; 簡介&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-1&quot;&gt;
+&lt;/div&gt;&lt;div id=&quot;outline-container-orgee3cfb4&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgee3cfb4&quot;&gt;&lt;span class=&quot;section-number-3&quot;&gt;1.1&lt;/span&gt; Jekyll and github&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-1-1&quot;&gt;
+&lt;p&gt;
+single static page is suitble for technology blogging
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-org7b71a5a&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org7b71a5a&quot;&gt;&lt;span class=&quot;section-number-3&quot;&gt;1.2&lt;/span&gt; Org Mode&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-1-2&quot;&gt;
+&lt;p&gt;
+Org mode is a more complcated markup language for write nots.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-org4a61ed1&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org4a61ed1&quot;&gt;&lt;span class=&quot;section-number-3&quot;&gt;1.3&lt;/span&gt; Org with Jekyll&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-1-3&quot;&gt;
+&lt;p&gt;
+Jekyll預設會去轉換Jekyll&lt;sub&gt;root&lt;/sub&gt;/&lt;sub&gt;posts下的.md文建檔&lt;/sub&gt;。若放在&lt;sub&gt;posts內的檔案為.html&lt;/sub&gt;，其實也是可以直接套用的。不過這裡會有點修改以符合Jekyll。
+其中最重要的就是所謂的Jekyll matter。如下：
+&lt;/p&gt;
+&lt;pre class=&quot;example&quot;&gt;
+---
+title: Post Title
+layout: posts
+categories: category
+tags: post tags
+---
+&lt;/pre&gt;
+&lt;p&gt;
+&lt;br /&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-org0623b84&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org0623b84&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;2&lt;/span&gt; 建立環境&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-2&quot;&gt;
+&lt;/div&gt;&lt;div id=&quot;outline-container-orgacff4ab&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgacff4ab&quot;&gt;&lt;span class=&quot;section-number-3&quot;&gt;2.1&lt;/span&gt; Jekyll + Github&lt;/h3&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org2684a7e&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org2684a7e&quot;&gt;&lt;span class=&quot;section-number-3&quot;&gt;2.2&lt;/span&gt; org-mode publish&lt;/h3&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</description>
+                <link>/blog/2017/02/28/org-jekyll-github</link>
+                <guid>/blog/2017/02/28/org-jekyll-github</guid>
+                <pubDate>2017-02-28T00:00:00+08:00</pubDate>
+        </item>
+
+        <item>
+                <title>Welcome to Jekyll!</title>
+                <description>&lt;p&gt;You’ll find this post in your &lt;code class=&quot;highlighter-rouge&quot;&gt;_posts&lt;/code&gt; directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run &lt;code class=&quot;highlighter-rouge&quot;&gt;jekyll serve&lt;/code&gt;, which launches a web server and auto-regenerates your site when a file is updated.&lt;/p&gt;
+
+&lt;p&gt;To add new posts, simply add a file in the &lt;code class=&quot;highlighter-rouge&quot;&gt;_posts&lt;/code&gt; directory that follows the convention &lt;code class=&quot;highlighter-rouge&quot;&gt;YYYY-MM-DD-name-of-post.ext&lt;/code&gt; and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.&lt;/p&gt;
+
+&lt;p&gt;Jekyll also offers powerful support for code snippets:&lt;/p&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-ruby&quot; data-lang=&quot;ruby&quot;&gt;&lt;span class=&quot;k&quot;&gt;def&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;print_hi&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;nb&quot;&gt;name&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;
+  &lt;span class=&quot;nb&quot;&gt;puts&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;Hi, &lt;/span&gt;&lt;span class=&quot;si&quot;&gt;#{&lt;/span&gt;&lt;span class=&quot;nb&quot;&gt;name&lt;/span&gt;&lt;span class=&quot;si&quot;&gt;}&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;
+&lt;span class=&quot;k&quot;&gt;end&lt;/span&gt;
+&lt;span class=&quot;n&quot;&gt;print_hi&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s1&quot;&gt;'Tom'&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;
+&lt;span class=&quot;c1&quot;&gt;#=&amp;gt; prints 'Hi, Tom' to STDOUT.&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+&lt;p&gt;Check out the &lt;a href=&quot;http://jekyllrb.com/docs/home&quot;&gt;Jekyll docs&lt;/a&gt; for more info on how to get the most out of Jekyll. File all bugs/feature requests at &lt;a href=&quot;https://github.com/jekyll/jekyll&quot;&gt;Jekyll’s GitHub repo&lt;/a&gt;. If you have questions, you can ask them on &lt;a href=&quot;https://talk.jekyllrb.com/&quot;&gt;Jekyll Talk&lt;/a&gt;.&lt;/p&gt;
+
+</description>
+                <link>/jekyll/update/2017/02/27/welcome-to-jekyll</link>
+                <guid>/jekyll/update/2017/02/27/welcome-to-jekyll</guid>
+                <pubDate>2017-02-27T01:19:42+08:00</pubDate>
+        </item>
+
+        <item>
+                <title>Benighted on the Ben.</title>
+                <description>&lt;div id=&quot;outline-container-org6a02d4b&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org6a02d4b&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;1&lt;/span&gt; Chapter one&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-1&quot;&gt;
+&lt;p&gt;
+It was early January when six of us travelled up to &amp;#x2026;.
+&lt;/p&gt;
+
+&lt;table border=&quot;2&quot; cellspacing=&quot;0&quot; cellpadding=&quot;6&quot; rules=&quot;groups&quot; frame=&quot;hsides&quot;&gt;
+
+
+&lt;colgroup&gt;
+&lt;col  class=&quot;org-left&quot; /&gt;
+
+&lt;col  class=&quot;org-right&quot; /&gt;
+
+&lt;col  class=&quot;org-right&quot; /&gt;
+&lt;/colgroup&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-left&quot;&gt;&amp;#xa0;&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;X&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;Y&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td class=&quot;org-left&quot;&gt;A&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;2&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td class=&quot;org-left&quot;&gt;B&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;3&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;4&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</description>
+                <link>/test/2017/01/01/test</link>
+                <guid>/test/2017/01/01/test</guid>
+                <pubDate>2017-01-01T00:00:00+08:00</pubDate>
+        </item>
+
+
+</channel>
+</rss>
