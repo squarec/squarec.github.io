@@ -42,10 +42,12 @@ categories: BLOG
 tags: blog org github
 ---
 {% endhighlight %}
+<p>
+<br />
+</p>
 </div>
 </div>
 </div>
-
 
 <div id="outline-container-org947e03d" class="outline-2">
 <h2 id="org947e03d"><span class="section-number-2">2</span> 建立環境</h2>
@@ -55,5 +57,56 @@ tags: blog org github
 </div>
 <div id="outline-container-orgbec80d2" class="outline-3">
 <h3 id="orgbec80d2"><span class="section-number-3">2.2</span> org-mode publish</h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+Add config below to .emacs
+</p>
+{% highlight lisp %}
+  ;; Org Publish to Stat Blog to Jekyll config Added 26 Mar 2015
+  ;; http://orgmode.org/worg/org-tutorials/org-jekyll.html
+  ;; Thanks to Ian BartoN
+  (setq org-publish-project-alist
+        '(
+          ("org-squarec"
+           ;; Path to your org files.
+           :base-directory "~/Documents/blog/org/"
+           :base-extension "org"
+
+           ;; Path to your Jekyll project.
+           :publishing-directory "~/Documents/blog/squarec.github.io/"
+           :recursive t
+           ;;:publishing-function org-publish-org-to-html
+           :publishing-function org-html-publish-to-html
+           :with-toc nil
+           :headline-levels 4
+           :auto-preamble nil
+           :auto-sitemap nil
+           :html-extension "html"
+           :table-of-contents nil
+           :section-numbers t
+           :html_head "<link rel=\"stylesheet\" type=\"text/css\" href=\"../assets/themes/havee/css/style.css\" />"
+           :body-only t ;; Only export section between <body> </body>
+           )
+
+          ("org-static-squarec"
+           :base-directory "~/Documents/blog/org/"
+           :base-extension "css\\|js\\|png\\|jpg\\|gif\\|pdf\\|mp3\\|ogg\\|swf\\|php"
+           :publishing-directory "~/Documents/blog/squarec.github.io/assets/"
+           :recursive t
+           :publishing-function org-publish-attachment)
+
+          ("combo" :components ("org-squarec" "org-static-squarec"))
+          ))
+{% endhighlight %}
+<p>
+then  use
+</p>
+{% highlight lisp %}
+org-publish-all
+{% endhighlight %}
+<p>
+to generate .html to publishing-directory/<sub>posts</sub>
+</p>
+</div>
 </div>
 </div>

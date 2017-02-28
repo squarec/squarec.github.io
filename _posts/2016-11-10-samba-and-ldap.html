@@ -1,0 +1,226 @@
+---
+layout: post
+title : Samba LDAP and TLS
+categories: HomeLab
+tags: ldap 
+---
+
+<div id="outline-container-orgd80f68e" class="outline-2">
+<h2 id="orgd80f68e"><span class="section-number-2">1</span> Introduction</h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Build a bare-mental environment with on central LDAP server 
+which provide user information for samba and unix
+</p>
+</div>
+</div>
+<div id="outline-container-orge3d6397" class="outline-2">
+<h2 id="orge3d6397"><span class="section-number-2">2</span> Setup</h2>
+<div class="outline-text-2" id="text-2">
+<p>
+The Homelab environment is consisted as:
+</p>
+<ul class="org-ul">
+<li>ESXi 6.0</li>
+<li>Ubuntu</li>
+<li>Windows 10</li>
+<li>FreeNAS</li>
+<li>CenOS</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org60c79cf" class="outline-2">
+<h2 id="org60c79cf"><span class="section-number-2">3</span> Summary:</h2>
+<div class="outline-text-2" id="text-3">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">VM</th>
+<th scope="col" class="org-right">Version</th>
+<th scope="col" class="org-left">function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">UBUNTU</td>
+<td class="org-right">16.04 TLS</td>
+<td class="org-left">Main linux server running LDAP</td>
+</tr>
+
+<tr>
+<td class="org-left">FREENAS</td>
+<td class="org-right">9.10</td>
+<td class="org-left">Main File server for home dir and SAMBA Sharing</td>
+</tr>
+
+<tr>
+<td class="org-left">Windows</td>
+<td class="org-right">10</td>
+<td class="org-left">Main windows app server</td>
+</tr>
+
+<tr>
+<td class="org-left">CentOS</td>
+<td class="org-right">5.8</td>
+<td class="org-left">Test Purpose</td>
+</tr>
+
+<tr>
+<td class="org-left">pfsense</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">Router OS</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div id="outline-container-org957b8c1" class="outline-2">
+<h2 id="org957b8c1"><span class="section-number-2">4</span> Purpose</h2>
+<div class="outline-text-2" id="text-4">
+<ul class="org-ul">
+<li>LDPA on Ubuntu for account central control.</li>
+<li>Ubuntu is PDC to share LDAP info fenu No modifier (work as command)</li>
+<li>FreeNAS Samba Server</li>
+<li>FreeNAS provide NFS Home directory sharing and Samba Server</li>
+<li>FreeNAS is DC and join main PDC on Ubuntu to get LDAP info for Samba</li>
+<li>Unix-like machine use Ubuntu LDAP to get POSIX info and allow user login</li>
+<li>TODO: autofs is used to auto mount NFS share on each machine</li>
+</ul>
+
+<p>
+-&#x2014;
+</p>
+</div>
+</div>
+
+<div id="outline-container-org381fbea" class="outline-2">
+<h2 id="org381fbea"><span class="section-number-2">5</span> LDAP and SAMBA</h2>
+<div class="outline-text-2" id="text-5">
+<ul class="org-ul">
+<li>Reference</li>
+<li>[Ubuntu doc: LDAP Server](<a href="https://help.ubuntu.com/lts/serverguide/openldap-server.html">https://help.ubuntu.com/lts/serverguide/openldap-server.html</a>){:target="*blank"}</li>
+
+<li>[Ubuntu doc: LDAP and Samba](<a href="https://help.ubuntu.com/lts/serverguide/samba-ldap.html">https://help.ubuntu.com/lts/serverguide/samba-ldap.html</a>){:target="*blank"}</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgd0bd5bc" class="outline-2">
+<h2 id="orgd0bd5bc"><span class="section-number-2">6</span> LDAP</h2>
+<div class="outline-text-2" id="text-6">
+<ul class="org-ul">
+<li>Install LDAP software</li>
+</ul>
+
+{% highlight bash %}
+sudo apt install slapd ldap-utils
+{% endhighlight %}
+
+<ul class="org-ul">
+<li>LDAP configure database structure</li>
+</ul>
+
+<p>
+This is what the slapd-config database/DIT looks like
+</p>
+
+{% highlight bash %}
+    /etc/ldap/slapd.d/
+    /etc/ldap/slapd.d/cn=config
+    /etc/ldap/slapd.d/cn=config/cn=module{0}.ldif
+    /etc/ldap/slapd.d/cn=config/cn=schema
+    /etc/ldap/slapd.d/cn=config/cn=schema/cn={0}core.ldif
+    /etc/ldap/slapd.d/cn=config/cn=schema/cn={1}cosine.ldif
+    /etc/ldap/slapd.d/cn=config/cn=schema/cn={2}nis.ldif
+    /etc/ldap/slapd.d/cn=config/cn=schema/cn={3}inetorgperson.ldif
+    /etc/ldap/slapd.d/cn=config/cn=schema.ldif
+    /etc/ldap/slapd.d/cn=config/olcBackend={0}hdb.ldif
+    /etc/ldap/slapd.d/cn=config/olcDatabase={0}config.ldif
+    /etc/ldap/slapd.d/cn=config/olcDatabase={-1}frontend.ldif
+    /etc/ldap/slapd.d/cn=config/olcDatabase={1}hdb.ldif
+    /etc/ldap/slapd.d/cn=config.ldif
+{% endhighlight %}
+
+<ul class="org-ul">
+<li>Modifying/Populating Database</li>
+</ul>
+<p>
+Creating LDIF file like this:
+</p>
+
+{% highlight linux %}
+adn: ou=People,dc=example,dc=com
+objectClass: organizationalUnit
+ou: People
+
+dn: ou=Groups,dc=example,dc=com
+objectClass: organizationalUnit
+ou: Groups
+
+dn: cn=miners,ou=Groups,dc=example,dc=com
+objectClass: posixGroup
+cn: miners
+gidNumber: 5000
+
+dn: uid=john,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: john
+sn: Doe
+givenName: John
+cn: John Doe
+displayName: John Doe
+uidNumber: 10000
+gidNumber: 5000
+userPassword: johnldap
+gecos: John Doe
+loginShell: /bin/bash
+homeDirectory: /home/john
+{% endhighlight %}
+
+
+<p>
+Add the content
+</p>
+
+{% highlight bash %}
+ldapadd -x -D cn=admin,dc=example,dc=com -W -f add_content.ldif
+{% endhighlight %}
+
+<p>
+Check the result
+</p>
+
+{% highlight bash %}
+ldapsearch -x -LLL -b dc=example,dc=com 'uid=john' cn gidNumber
+{% endhighlight %}
+
+<p>
+It's suggest to use [phpldapadmin](<a href="http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page">http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page</a>){:target="*blank"}
+to handle LDAP database
+</p>
+
+<ul class="org-ul">
+<li>User permission control</li>
+</ul>
+<p>
+TBD
+</p>
+</div>
+</div>
+
+<div id="outline-container-org062e81b" class="outline-2">
+<h2 id="org062e81b"><span class="section-number-2">7</span> TLS</h2>
+</div>

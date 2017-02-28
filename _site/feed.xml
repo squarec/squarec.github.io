@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="http://jekyllrb.com" version="3.3.1">Jekyll</generator><link href="/feed.xml" rel="self" type="application/atom+xml" /><link href="/" rel="alternate" type="text/html" /><updated>2017-02-28T16:10:24+08:00</updated><id>/</id><title type="html">SF</title><author><name>Yitao Yao</name></author><entry><title type="html">建立使用org格式的github with jekyll</title><link href="/blog/2017/02/28/org-jekyll-github" rel="alternate" type="text/html" title="建立使用org格式的github with jekyll" /><published>2017-02-28T00:00:00+08:00</published><updated>2017-02-28T00:00:00+08:00</updated><id>/blog/2017/02/28/org-jekyll-github</id><content type="html" xml:base="/blog/2017/02/28/org-jekyll-github">&lt;div id=&quot;outline-container-org1dbdd7b&quot; class=&quot;outline-2&quot;&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="http://jekyllrb.com" version="3.3.1">Jekyll</generator><link href="/feed.xml" rel="self" type="application/atom+xml" /><link href="/" rel="alternate" type="text/html" /><updated>2017-03-01T00:28:29+08:00</updated><id>/</id><title type="html">SF</title><author><name>Yitao Yao</name></author><entry><title type="html">建立使用org格式的github with jekyll</title><link href="/blog/2017/02/28/org-jekyll-github" rel="alternate" type="text/html" title="建立使用org格式的github with jekyll" /><published>2017-02-28T00:00:00+08:00</published><updated>2017-02-28T00:00:00+08:00</updated><id>/blog/2017/02/28/org-jekyll-github</id><content type="html" xml:base="/blog/2017/02/28/org-jekyll-github">&lt;div id=&quot;outline-container-org1dbdd7b&quot; class=&quot;outline-2&quot;&gt;
 &lt;h2 id=&quot;org1dbdd7b&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;1&lt;/span&gt; 簡介&lt;/h2&gt;
 &lt;div class=&quot;outline-text-2&quot; id=&quot;text-1&quot;&gt;
 &lt;/div&gt;&lt;div id=&quot;outline-container-org936c5b9&quot; class=&quot;outline-3&quot;&gt;
@@ -33,10 +33,12 @@ Jekyll預設會去轉換 Jekyll&lt;sub&gt;root&lt;/sub&gt;/&lt;sub&gt;posts下�
 &lt;span class=&quot;ss&quot;&gt;categories: &lt;/span&gt;&lt;span class=&quot;no&quot;&gt;BLOG&lt;/span&gt;
 &lt;span class=&quot;ss&quot;&gt;tags: &lt;/span&gt;&lt;span class=&quot;n&quot;&gt;blog&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;org&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;github&lt;/span&gt;
 &lt;span class=&quot;o&quot;&gt;---&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;
+&lt;br /&gt;
+&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-
 
 &lt;div id=&quot;outline-container-org947e03d&quot; class=&quot;outline-2&quot;&gt;
 &lt;h2 id=&quot;org947e03d&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;2&lt;/span&gt; 建立環境&lt;/h2&gt;
@@ -46,6 +48,53 @@ Jekyll預設會去轉換 Jekyll&lt;sub&gt;root&lt;/sub&gt;/&lt;sub&gt;posts下�
 &lt;/div&gt;
 &lt;div id=&quot;outline-container-orgbec80d2&quot; class=&quot;outline-3&quot;&gt;
 &lt;h3 id=&quot;orgbec80d2&quot;&gt;&lt;span class=&quot;section-number-3&quot;&gt;2.2&lt;/span&gt; org-mode publish&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-2-2&quot;&gt;
+&lt;p&gt;
+Add config below to .emacs
+&lt;/p&gt;
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-lisp&quot; data-lang=&quot;lisp&quot;&gt;  ;; Org Publish to Stat Blog to Jekyll config Added 26 Mar 2015
+  ;; http://orgmode.org/worg/org-tutorials/org-jekyll.html
+  ;; Thanks to Ian BartoN
+  (setq org-publish-project-alist
+        '(
+          (&quot;org-squarec&quot;
+           ;; Path to your org files.
+           :base-directory &quot;~/Documents/blog/org/&quot;
+           :base-extension &quot;org&quot;
+
+           ;; Path to your Jekyll project.
+           :publishing-directory &quot;~/Documents/blog/squarec.github.io/&quot;
+           :recursive t
+           ;;:publishing-function org-publish-org-to-html
+           :publishing-function org-html-publish-to-html
+           :with-toc nil
+           :headline-levels 4
+           :auto-preamble nil
+           :auto-sitemap nil
+           :html-extension &quot;html&quot;
+           :table-of-contents nil
+           :section-numbers t
+           :html_head &quot;&amp;lt;link rel=\&quot;stylesheet\&quot; type=\&quot;text/css\&quot; href=\&quot;../assets/themes/havee/css/style.css\&quot; /&amp;gt;&quot;
+           :body-only t ;; Only export section between &amp;lt;body&amp;gt; &amp;lt;/body&amp;gt;
+           )
+
+          (&quot;org-static-squarec&quot;
+           :base-directory &quot;~/Documents/blog/org/&quot;
+           :base-extension &quot;css\\|js\\|png\\|jpg\\|gif\\|pdf\\|mp3\\|ogg\\|swf\\|php&quot;
+           :publishing-directory &quot;~/Documents/blog/squarec.github.io/assets/&quot;
+           :recursive t
+           :publishing-function org-publish-attachment)
+
+          (&quot;combo&quot; :components (&quot;org-squarec&quot; &quot;org-static-squarec&quot;))
+          ))&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;
+then  use
+&lt;/p&gt;
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-lisp&quot; data-lang=&quot;lisp&quot;&gt;org-publish-all&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;
+to generate .html to publishing-directory/&lt;sub&gt;posts&lt;/sub&gt;
+&lt;/p&gt;
+&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;</content><author><name>Yitao Yao</name></author><category term="blog" /><category term="org" /><category term="github" /><summary type="html">1 簡介 1.1 Jekyll and github single static page is suitble for technology blogging</summary></entry><entry><title type="html">Welcome to Jekyll!</title><link href="/jekyll/update/2017/02/27/welcome-to-jekyll" rel="alternate" type="text/html" title="Welcome to Jekyll!" /><published>2017-02-27T01:19:42+08:00</published><updated>2017-02-27T01:19:42+08:00</updated><id>/jekyll/update/2017/02/27/welcome-to-jekyll</id><content type="html" xml:base="/jekyll/update/2017/02/27/welcome-to-jekyll">&lt;p&gt;You’ll find this post in your &lt;code class=&quot;highlighter-rouge&quot;&gt;_posts&lt;/code&gt; directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run &lt;code class=&quot;highlighter-rouge&quot;&gt;jekyll serve&lt;/code&gt;, which launches a web server and auto-regenerates your site when a file is updated.&lt;/p&gt;
 
@@ -97,67 +146,213 @@ It was early January when six of us travelled up to &amp;#x2026;.
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;</content><author><name>Yitao Yao</name></author><summary type="html">1 Chapter one It was early January when six of us travelled up to &amp;#x2026;.</summary></entry><entry><title type="html">Samba LDAP and TLS</title><link href="/homelab/2016/11/10/samba-and-ldap" rel="alternate" type="text/html" title="Samba LDAP and TLS" /><published>2016-11-10T00:00:00+08:00</published><updated>2016-11-10T00:00:00+08:00</updated><id>/homelab/2016/11/10/samba-and-ldap</id><content type="html" xml:base="/homelab/2016/11/10/samba-and-ldap">&lt;div id=&quot;outline-container-orgd80f68e&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgd80f68e&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;1&lt;/span&gt; Introduction&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-1&quot;&gt;
 &lt;p&gt;
-&lt;br /&gt;
+Build a bare-mental environment with on central LDAP server 
+which provide user information for samba and unix
 &lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orge3d6397&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orge3d6397&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;2&lt;/span&gt; Setup&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-2&quot;&gt;
+&lt;p&gt;
+The Homelab environment is consisted as:
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;ESXi 6.0&lt;/li&gt;
+&lt;li&gt;Ubuntu&lt;/li&gt;
+&lt;li&gt;Windows 10&lt;/li&gt;
+&lt;li&gt;FreeNAS&lt;/li&gt;
+&lt;li&gt;CenOS&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-org60c79cf&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org60c79cf&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;3&lt;/span&gt; Summary:&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-3&quot;&gt;
 &lt;table border=&quot;2&quot; cellspacing=&quot;0&quot; cellpadding=&quot;6&quot; rules=&quot;groups&quot; frame=&quot;hsides&quot;&gt;
 
 
 &lt;colgroup&gt;
-&lt;col  class=&quot;org-right&quot; /&gt;
-&lt;/colgroup&gt;
-
-&lt;colgroup&gt;
-&lt;col  class=&quot;org-right&quot; /&gt;
+&lt;col  class=&quot;org-left&quot; /&gt;
 
 &lt;col  class=&quot;org-right&quot; /&gt;
 
-&lt;col  class=&quot;org-right&quot; /&gt;
-&lt;/colgroup&gt;
-
-&lt;colgroup&gt;
-&lt;col  class=&quot;org-right&quot; /&gt;
-
-&lt;col  class=&quot;org-right&quot; /&gt;
+&lt;col  class=&quot;org-left&quot; /&gt;
 &lt;/colgroup&gt;
 &lt;thead&gt;
 &lt;tr&gt;
-&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;/th&gt;
-&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;sup&gt;2&lt;/sup&gt;&lt;/th&gt;
-&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;sup&gt;3&lt;/sup&gt;&lt;/th&gt;
-&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;sup&gt;4&lt;/sup&gt;&lt;/th&gt;
-&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;&lt;code&gt;sqrt(n)&lt;/code&gt;&lt;/th&gt;
-&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;&lt;code&gt;sqrt[4](N)&lt;/code&gt;&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-left&quot;&gt;VM&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;Version&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-left&quot;&gt;function&lt;/th&gt;
 &lt;/tr&gt;
 &lt;/thead&gt;
 &lt;tbody&gt;
 &lt;tr&gt;
-&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;UBUNTU&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;16.04 TLS&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;Main linux server running LDAP&lt;/td&gt;
 &lt;/tr&gt;
 
 &lt;tr&gt;
-&lt;td class=&quot;org-right&quot;&gt;2&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;4&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;8&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;16&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1.4142&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1.1892&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;FREENAS&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;9.10&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;Main File server for home dir and SAMBA Sharing&lt;/td&gt;
 &lt;/tr&gt;
 
 &lt;tr&gt;
-&lt;td class=&quot;org-right&quot;&gt;3&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;9&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;27&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;81&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1.7321&lt;/td&gt;
-&lt;td class=&quot;org-right&quot;&gt;1.3161&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;Windows&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;10&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;Main windows app server&lt;/td&gt;
+&lt;/tr&gt;
+
+&lt;tr&gt;
+&lt;td class=&quot;org-left&quot;&gt;CentOS&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;5.8&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;Test Purpose&lt;/td&gt;
+&lt;/tr&gt;
+
+&lt;tr&gt;
+&lt;td class=&quot;org-left&quot;&gt;pfsense&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;&amp;#xa0;&lt;/td&gt;
+&lt;td class=&quot;org-left&quot;&gt;Router OS&lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;</content><author><name>Yitao Yao</name></author><summary type="html">1 Chapter one It was early January when six of us travelled up to &amp;#x2026;.</summary></entry></feed>
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-org957b8c1&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org957b8c1&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;4&lt;/span&gt; Purpose&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-4&quot;&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;LDPA on Ubuntu for account central control.&lt;/li&gt;
+&lt;li&gt;Ubuntu is PDC to share LDAP info fenu No modifier (work as command)&lt;/li&gt;
+&lt;li&gt;FreeNAS Samba Server&lt;/li&gt;
+&lt;li&gt;FreeNAS provide NFS Home directory sharing and Samba Server&lt;/li&gt;
+&lt;li&gt;FreeNAS is DC and join main PDC on Ubuntu to get LDAP info for Samba&lt;/li&gt;
+&lt;li&gt;Unix-like machine use Ubuntu LDAP to get POSIX info and allow user login&lt;/li&gt;
+&lt;li&gt;TODO: autofs is used to auto mount NFS share on each machine&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;
+-&amp;#x2014;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-org381fbea&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org381fbea&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;5&lt;/span&gt; LDAP and SAMBA&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-5&quot;&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Reference&lt;/li&gt;
+&lt;li&gt;[Ubuntu doc: LDAP Server](&lt;a href=&quot;https://help.ubuntu.com/lts/serverguide/openldap-server.html&quot;&gt;https://help.ubuntu.com/lts/serverguide/openldap-server.html&lt;/a&gt;){:target=&quot;*blank&quot;}&lt;/li&gt;
+
+&lt;li&gt;[Ubuntu doc: LDAP and Samba](&lt;a href=&quot;https://help.ubuntu.com/lts/serverguide/samba-ldap.html&quot;&gt;https://help.ubuntu.com/lts/serverguide/samba-ldap.html&lt;/a&gt;){:target=&quot;*blank&quot;}&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-orgd0bd5bc&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgd0bd5bc&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;6&lt;/span&gt; LDAP&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-6&quot;&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Install LDAP software&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;sudo apt install slapd ldap-utils&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;LDAP configure database structure&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;
+This is what the slapd-config database/DIT looks like
+&lt;/p&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;    /etc/ldap/slapd.d/
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;module&lt;span class=&quot;o&quot;&gt;{&lt;/span&gt;0&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;schema
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;schema/cn&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;0&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;core.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;schema/cn&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;1&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;cosine.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;schema/cn&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;2&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;nis.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;schema/cn&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;3&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;inetorgperson.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;schema.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/olcBackend&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;0&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;hdb.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/olcDatabase&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;0&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;config.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/olcDatabase&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;-1&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;frontend.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config/olcDatabase&lt;span class=&quot;o&quot;&gt;={&lt;/span&gt;1&lt;span class=&quot;o&quot;&gt;}&lt;/span&gt;hdb.ldif
+    /etc/ldap/slapd.d/cn&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;config.ldif&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Modifying/Populating Database&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+Creating LDIF file like this:
+&lt;/p&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-linux&quot; data-lang=&quot;linux&quot;&gt;adn: ou=People,dc=example,dc=com
+objectClass: organizationalUnit
+ou: People
+
+dn: ou=Groups,dc=example,dc=com
+objectClass: organizationalUnit
+ou: Groups
+
+dn: cn=miners,ou=Groups,dc=example,dc=com
+objectClass: posixGroup
+cn: miners
+gidNumber: 5000
+
+dn: uid=john,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: john
+sn: Doe
+givenName: John
+cn: John Doe
+displayName: John Doe
+uidNumber: 10000
+gidNumber: 5000
+userPassword: johnldap
+gecos: John Doe
+loginShell: /bin/bash
+homeDirectory: /home/john&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+
+&lt;p&gt;
+Add the content
+&lt;/p&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;ldapadd -x -D &lt;span class=&quot;nv&quot;&gt;cn&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;admin,dc&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;example,dc&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;com -W -f add_content.ldif&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+&lt;p&gt;
+Check the result
+&lt;/p&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-bash&quot; data-lang=&quot;bash&quot;&gt;ldapsearch -x -LLL -b &lt;span class=&quot;nv&quot;&gt;dc&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;example,dc&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;com &lt;span class=&quot;s1&quot;&gt;'uid=john'&lt;/span&gt; cn gidNumber&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+&lt;p&gt;
+It's suggest to use [phpldapadmin](&lt;a href=&quot;http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page&quot;&gt;http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page&lt;/a&gt;){:target=&quot;*blank&quot;}
+to handle LDAP database
+&lt;/p&gt;
+
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;User permission control&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+TBD
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;outline-container-org062e81b&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org062e81b&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;7&lt;/span&gt; TLS&lt;/h2&gt;
+&lt;/div&gt;</content><author><name>Yitao Yao</name></author><category term="ldap" /><summary type="html">1 Introduction Build a bare-mental environment with on central LDAP server which provide user information for samba and unix 2 Setup The Homelab environment is consisted as: ESXi 6.0 Ubuntu Windows 10 FreeNAS CenOS</summary></entry></feed>

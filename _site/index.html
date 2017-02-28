@@ -199,10 +199,12 @@ Jekyll預設會去轉換 Jekyll<sub>root</sub>/<sub>posts下的.md文建檔</sub
 <span class="ss">categories: </span><span class="no">BLOG</span>
 <span class="ss">tags: </span><span class="n">blog</span> <span class="n">org</span> <span class="n">github</span>
 <span class="o">---</span></code></pre></figure>
+<p>
+<br />
+</p>
 </div>
 </div>
 </div>
-
 
 <div id="outline-container-org947e03d" class="outline-2">
 <h2 id="org947e03d"><span class="section-number-2">2</span> 建立環境</h2>
@@ -212,6 +214,53 @@ Jekyll預設會去轉換 Jekyll<sub>root</sub>/<sub>posts下的.md文建檔</sub
 </div>
 <div id="outline-container-orgbec80d2" class="outline-3">
 <h3 id="orgbec80d2"><span class="section-number-3">2.2</span> org-mode publish</h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+Add config below to .emacs
+</p>
+<figure class="highlight"><pre><code class="language-lisp" data-lang="lisp">  ;; Org Publish to Stat Blog to Jekyll config Added 26 Mar 2015
+  ;; http://orgmode.org/worg/org-tutorials/org-jekyll.html
+  ;; Thanks to Ian BartoN
+  (setq org-publish-project-alist
+        '(
+          ("org-squarec"
+           ;; Path to your org files.
+           :base-directory "~/Documents/blog/org/"
+           :base-extension "org"
+
+           ;; Path to your Jekyll project.
+           :publishing-directory "~/Documents/blog/squarec.github.io/"
+           :recursive t
+           ;;:publishing-function org-publish-org-to-html
+           :publishing-function org-html-publish-to-html
+           :with-toc nil
+           :headline-levels 4
+           :auto-preamble nil
+           :auto-sitemap nil
+           :html-extension "html"
+           :table-of-contents nil
+           :section-numbers t
+           :html_head "&lt;link rel=\"stylesheet\" type=\"text/css\" href=\"../assets/themes/havee/css/style.css\" /&gt;"
+           :body-only t ;; Only export section between &lt;body&gt; &lt;/body&gt;
+           )
+
+          ("org-static-squarec"
+           :base-directory "~/Documents/blog/org/"
+           :base-extension "css\\|js\\|png\\|jpg\\|gif\\|pdf\\|mp3\\|ogg\\|swf\\|php"
+           :publishing-directory "~/Documents/blog/squarec.github.io/assets/"
+           :recursive t
+           :publishing-function org-publish-attachment)
+
+          ("combo" :components ("org-squarec" "org-static-squarec"))
+          ))</code></pre></figure>
+<p>
+then  use
+</p>
+<figure class="highlight"><pre><code class="language-lisp" data-lang="lisp">org-publish-all</code></pre></figure>
+<p>
+to generate .html to publishing-directory/<sub>posts</sub>
+</p>
+</div>
 </div>
 </div>
 
@@ -314,74 +363,245 @@ It was early January when six of us travelled up to &#x2026;.
 </tr>
 </tbody>
 </table>
-<p>
-<br />
-</p>
-<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
-
-
-<colgroup>
-<col  class="org-right" />
-</colgroup>
-
-<colgroup>
-<col  class="org-right" />
-
-<col  class="org-right" />
-
-<col  class="org-right" />
-</colgroup>
-
-<colgroup>
-<col  class="org-right" />
-
-<col  class="org-right" />
-</colgroup>
-<thead>
-<tr>
-<th scope="col" class="org-right">N</th>
-<th scope="col" class="org-right">N<sup>2</sup></th>
-<th scope="col" class="org-right">N<sup>3</sup></th>
-<th scope="col" class="org-right">N<sup>4</sup></th>
-<th scope="col" class="org-right"><code>sqrt(n)</code></th>
-<th scope="col" class="org-right"><code>sqrt[4](N)</code></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="org-right">1</td>
-<td class="org-right">1</td>
-<td class="org-right">1</td>
-<td class="org-right">1</td>
-<td class="org-right">1</td>
-<td class="org-right">1</td>
-</tr>
-
-<tr>
-<td class="org-right">2</td>
-<td class="org-right">4</td>
-<td class="org-right">8</td>
-<td class="org-right">16</td>
-<td class="org-right">1.4142</td>
-<td class="org-right">1.1892</td>
-</tr>
-
-<tr>
-<td class="org-right">3</td>
-<td class="org-right">9</td>
-<td class="org-right">27</td>
-<td class="org-right">81</td>
-<td class="org-right">1.7321</td>
-<td class="org-right">1.3161</td>
-</tr>
-</tbody>
-</table>
 </div>
 </div>
 
 				
 				</span>
 				<span class="readmore"><a href="/test/2017/01/01/test">Read More</a></span>
+			</div>
+		</div>
+		<div class="clearboth"></div>
+		
+		<div class="journal-article">
+			<div class="journal-post-info">
+				
+				
+				<div class="journal-cat-box">
+
+<a href="/categories.html#HomeLab-ref" title="HomeLab">
+	HomeLab
+
+</a>
+</div>
+				
+			</div>
+			<div class="journal-body">
+				<h1 class="journal-title"><a href="/homelab/2016/11/10/samba-and-ldap">Samba LDAP and TLS</a><span class="author"></span></h1>
+				
+				<span class="teaser"><div id="outline-container-orgd80f68e" class="outline-2">
+<h2 id="orgd80f68e"><span class="section-number-2">1</span> Introduction</h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Build a bare-mental environment with on central LDAP server 
+which provide user information for samba and unix
+</p>
+</div>
+</div>
+<div id="outline-container-orge3d6397" class="outline-2">
+<h2 id="orge3d6397"><span class="section-number-2">2</span> Setup</h2>
+<div class="outline-text-2" id="text-2">
+<p>
+The Homelab environment is consisted as:
+</p>
+<ul class="org-ul">
+<li>ESXi 6.0</li>
+<li>Ubuntu</li>
+<li>Windows 10</li>
+<li>FreeNAS</li>
+<li>CenOS</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org60c79cf" class="outline-2">
+<h2 id="org60c79cf"><span class="section-number-2">3</span> Summary:</h2>
+<div class="outline-text-2" id="text-3">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">VM</th>
+<th scope="col" class="org-right">Version</th>
+<th scope="col" class="org-left">function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">UBUNTU</td>
+<td class="org-right">16.04 TLS</td>
+<td class="org-left">Main linux server running LDAP</td>
+</tr>
+
+<tr>
+<td class="org-left">FREENAS</td>
+<td class="org-right">9.10</td>
+<td class="org-left">Main File server for home dir and SAMBA Sharing</td>
+</tr>
+
+<tr>
+<td class="org-left">Windows</td>
+<td class="org-right">10</td>
+<td class="org-left">Main windows app server</td>
+</tr>
+
+<tr>
+<td class="org-left">CentOS</td>
+<td class="org-right">5.8</td>
+<td class="org-left">Test Purpose</td>
+</tr>
+
+<tr>
+<td class="org-left">pfsense</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">Router OS</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div id="outline-container-org957b8c1" class="outline-2">
+<h2 id="org957b8c1"><span class="section-number-2">4</span> Purpose</h2>
+<div class="outline-text-2" id="text-4">
+<ul class="org-ul">
+<li>LDPA on Ubuntu for account central control.</li>
+<li>Ubuntu is PDC to share LDAP info fenu No modifier (work as command)</li>
+<li>FreeNAS Samba Server</li>
+<li>FreeNAS provide NFS Home directory sharing and Samba Server</li>
+<li>FreeNAS is DC and join main PDC on Ubuntu to get LDAP info for Samba</li>
+<li>Unix-like machine use Ubuntu LDAP to get POSIX info and allow user login</li>
+<li>TODO: autofs is used to auto mount NFS share on each machine</li>
+</ul>
+
+<p>
+-&#x2014;
+</p>
+</div>
+</div>
+
+<div id="outline-container-org381fbea" class="outline-2">
+<h2 id="org381fbea"><span class="section-number-2">5</span> LDAP and SAMBA</h2>
+<div class="outline-text-2" id="text-5">
+<ul class="org-ul">
+<li>Reference</li>
+<li>[Ubuntu doc: LDAP Server](<a href="https://help.ubuntu.com/lts/serverguide/openldap-server.html">https://help.ubuntu.com/lts/serverguide/openldap-server.html</a>){:target="*blank"}</li>
+
+<li>[Ubuntu doc: LDAP and Samba](<a href="https://help.ubuntu.com/lts/serverguide/samba-ldap.html">https://help.ubuntu.com/lts/serverguide/samba-ldap.html</a>){:target="*blank"}</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgd0bd5bc" class="outline-2">
+<h2 id="orgd0bd5bc"><span class="section-number-2">6</span> LDAP</h2>
+<div class="outline-text-2" id="text-6">
+<ul class="org-ul">
+<li>Install LDAP software</li>
+</ul>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">sudo apt install slapd ldap-utils</code></pre></figure>
+
+<ul class="org-ul">
+<li>LDAP configure database structure</li>
+</ul>
+
+<p>
+This is what the slapd-config database/DIT looks like
+</p>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">    /etc/ldap/slapd.d/
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>module<span class="o">{</span>0<span class="o">}</span>.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>0<span class="o">}</span>core.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>1<span class="o">}</span>cosine.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>2<span class="o">}</span>nis.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>3<span class="o">}</span>inetorgperson.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcBackend<span class="o">={</span>0<span class="o">}</span>hdb.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcDatabase<span class="o">={</span>0<span class="o">}</span>config.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcDatabase<span class="o">={</span>-1<span class="o">}</span>frontend.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcDatabase<span class="o">={</span>1<span class="o">}</span>hdb.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config.ldif</code></pre></figure>
+
+<ul class="org-ul">
+<li>Modifying/Populating Database</li>
+</ul>
+<p>
+Creating LDIF file like this:
+</p>
+
+<figure class="highlight"><pre><code class="language-linux" data-lang="linux">adn: ou=People,dc=example,dc=com
+objectClass: organizationalUnit
+ou: People
+
+dn: ou=Groups,dc=example,dc=com
+objectClass: organizationalUnit
+ou: Groups
+
+dn: cn=miners,ou=Groups,dc=example,dc=com
+objectClass: posixGroup
+cn: miners
+gidNumber: 5000
+
+dn: uid=john,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: john
+sn: Doe
+givenName: John
+cn: John Doe
+displayName: John Doe
+uidNumber: 10000
+gidNumber: 5000
+userPassword: johnldap
+gecos: John Doe
+loginShell: /bin/bash
+homeDirectory: /home/john</code></pre></figure>
+
+
+<p>
+Add the content
+</p>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">ldapadd -x -D <span class="nv">cn</span><span class="o">=</span>admin,dc<span class="o">=</span>example,dc<span class="o">=</span>com -W -f add_content.ldif</code></pre></figure>
+
+<p>
+Check the result
+</p>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">ldapsearch -x -LLL -b <span class="nv">dc</span><span class="o">=</span>example,dc<span class="o">=</span>com <span class="s1">'uid=john'</span> cn gidNumber</code></pre></figure>
+
+<p>
+It's suggest to use [phpldapadmin](<a href="http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page">http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page</a>){:target="*blank"}
+to handle LDAP database
+</p>
+
+<ul class="org-ul">
+<li>User permission control</li>
+</ul>
+<p>
+TBD
+</p>
+</div>
+</div>
+
+<div id="outline-container-org062e81b" class="outline-2">
+<h2 id="org062e81b"><span class="section-number-2">7</span> TLS</h2>
+</div>
+
+				
+				</span>
+				<span class="readmore"><a href="/homelab/2016/11/10/samba-and-ldap">Read More</a></span>
 			</div>
 		</div>
 		<div class="clearboth"></div>
@@ -414,6 +634,10 @@ It was early January when six of us travelled up to &#x2026;.
 
 
   
+     
+    	<li><a href="/categories.html#HomeLab-ref">
+    		HomeLab <span>1</span>
+    	</a></li>
      
     	<li><a href="/categories.html#test-ref">
     		test <span>1</span>
