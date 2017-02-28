@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="http://jekyllrb.com" version="3.3.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2017-02-28T15:03:41+08:00</updated><id>http://localhost:4000/</id><title type="html">SF</title><author><name>Yitao Yao</name></author><entry><title type="html">建立使用org格式的github with jekyll</title><link href="http://localhost:4000/blog/2017/02/28/org-jekyll-github" rel="alternate" type="text/html" title="建立使用org格式的github with jekyll" /><published>2017-02-28T00:00:00+08:00</published><updated>2017-02-28T00:00:00+08:00</updated><id>http://localhost:4000/blog/2017/02/28/org-jekyll-github</id><content type="html" xml:base="http://localhost:4000/blog/2017/02/28/org-jekyll-github">&lt;div id=&quot;outline-container-org1dbdd7b&quot; class=&quot;outline-2&quot;&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="http://jekyllrb.com" version="3.3.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2017-02-28T15:17:53+08:00</updated><id>http://localhost:4000/</id><title type="html">SF</title><author><name>Yitao Yao</name></author><entry><title type="html">建立使用org格式的github with jekyll</title><link href="http://localhost:4000/blog/2017/02/28/org-jekyll-github" rel="alternate" type="text/html" title="建立使用org格式的github with jekyll" /><published>2017-02-28T00:00:00+08:00</published><updated>2017-02-28T00:00:00+08:00</updated><id>http://localhost:4000/blog/2017/02/28/org-jekyll-github</id><content type="html" xml:base="http://localhost:4000/blog/2017/02/28/org-jekyll-github">&lt;div id=&quot;outline-container-org1dbdd7b&quot; class=&quot;outline-2&quot;&gt;
 &lt;h2 id=&quot;org1dbdd7b&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;1&lt;/span&gt; 簡介&lt;/h2&gt;
 &lt;div class=&quot;outline-text-2&quot; id=&quot;text-1&quot;&gt;
 &lt;/div&gt;&lt;div id=&quot;outline-container-org936c5b9&quot; class=&quot;outline-3&quot;&gt;
@@ -33,10 +33,12 @@ Jekyll預設會去轉換 Jekyll&lt;sub&gt;root&lt;/sub&gt;/&lt;sub&gt;posts下�
 &lt;span class=&quot;ss&quot;&gt;categories: &lt;/span&gt;&lt;span class=&quot;no&quot;&gt;BLOG&lt;/span&gt;
 &lt;span class=&quot;ss&quot;&gt;tags: &lt;/span&gt;&lt;span class=&quot;n&quot;&gt;blog&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;org&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;github&lt;/span&gt;
 &lt;span class=&quot;o&quot;&gt;---&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+&lt;p&gt;
+&lt;br /&gt;
+&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-
 
 &lt;div id=&quot;outline-container-org947e03d&quot; class=&quot;outline-2&quot;&gt;
 &lt;h2 id=&quot;org947e03d&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;2&lt;/span&gt; 建立環境&lt;/h2&gt;
