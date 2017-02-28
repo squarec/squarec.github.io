@@ -4,7 +4,7 @@
  <title>SF</title>
  <link href="/" rel="self"/>
  <link href=""/>
- <updated>2017-02-28T15:25:29+08:00</updated>
+ <updated>2017-02-28T16:10:24+08:00</updated>
  <id></id>
  <author>
    <name>Yitao Yao</name>
@@ -104,8 +104,8 @@ Jekyll預設會去轉換 Jekyll&lt;sub&gt;root&lt;/sub&gt;/&lt;sub&gt;posts下�
 It was early January when six of us travelled up to &amp;#x2026;.
 &lt;/p&gt;
 
-&lt;table border=&quot;2&quot; cellspacing=&quot;0&quot; cellpadding=&quot;6&quot; rules=&quot;all&quot; frame=&quot;border&quot;&gt;
-&lt;caption class=&quot;t-above&quot;&gt;&lt;span class=&quot;table-number&quot;&gt;Table 1:&lt;/span&gt; This is a table with lines around and between cells&lt;/caption&gt;
+&lt;table border=&quot;2&quot; cellspacing=&quot;0&quot; cellpadding=&quot;6&quot; rules=&quot;groups&quot; frame=&quot;hsides&quot;&gt;
+
 
 &lt;colgroup&gt;
 &lt;col  class=&quot;org-left&quot; /&gt;
@@ -127,12 +127,73 @@ It was early January when six of us travelled up to &amp;#x2026;.
 &lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
 &lt;td class=&quot;org-right&quot;&gt;2&lt;/td&gt;
 &lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;tbody&gt;
+
 &lt;tr&gt;
 &lt;td class=&quot;org-left&quot;&gt;B&lt;/td&gt;
 &lt;td class=&quot;org-right&quot;&gt;3&lt;/td&gt;
 &lt;td class=&quot;org-right&quot;&gt;4&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;
+&lt;br /&gt;
+&lt;/p&gt;
+&lt;table border=&quot;2&quot; cellspacing=&quot;0&quot; cellpadding=&quot;6&quot; rules=&quot;groups&quot; frame=&quot;hsides&quot;&gt;
+
+
+&lt;colgroup&gt;
+&lt;col  class=&quot;org-right&quot; /&gt;
+&lt;/colgroup&gt;
+
+&lt;colgroup&gt;
+&lt;col  class=&quot;org-right&quot; /&gt;
+
+&lt;col  class=&quot;org-right&quot; /&gt;
+
+&lt;col  class=&quot;org-right&quot; /&gt;
+&lt;/colgroup&gt;
+
+&lt;colgroup&gt;
+&lt;col  class=&quot;org-right&quot; /&gt;
+
+&lt;col  class=&quot;org-right&quot; /&gt;
+&lt;/colgroup&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;sup&gt;2&lt;/sup&gt;&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;sup&gt;3&lt;/sup&gt;&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;N&lt;sup&gt;4&lt;/sup&gt;&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;&lt;code&gt;sqrt(n)&lt;/code&gt;&lt;/th&gt;
+&lt;th scope=&quot;col&quot; class=&quot;org-right&quot;&gt;&lt;code&gt;sqrt[4](N)&lt;/code&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1&lt;/td&gt;
+&lt;/tr&gt;
+
+&lt;tr&gt;
+&lt;td class=&quot;org-right&quot;&gt;2&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;4&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;8&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;16&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1.4142&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1.1892&lt;/td&gt;
+&lt;/tr&gt;
+
+&lt;tr&gt;
+&lt;td class=&quot;org-right&quot;&gt;3&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;9&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;27&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;81&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1.7321&lt;/td&gt;
+&lt;td class=&quot;org-right&quot;&gt;1.3161&lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
