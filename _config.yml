@@ -6,7 +6,8 @@ exclude: [".rvmrc", ".rbenv-version", "README.md", "Rakefile", "changelog.md"]
 highlighter: rouge
 
 markdown: kramdown
-  
+encoding: utf-8
+ 
 # The title and tagline is showed on homepage
 #
 title :  SF 
