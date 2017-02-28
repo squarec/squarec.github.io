@@ -5,6 +5,8 @@
 /atom.xml
 /categories
 /
+/
+/pages
 /rss.xml
 /search
 /sitemap.txt
@@ -15,3 +17,4 @@
 /blog/2017/02/28/org-jekyll-github
 /jekyll/update/2017/02/27/welcome-to-jekyll
 /test/2017/01/01/test
+/lessons/2011/12/29/jekyll-introduction
