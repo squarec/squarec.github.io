@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>http://localhost:4000/lessons/2011/12/29/jekyll-introduction</loc>
+<lastmod>2011-12-29T00:00:00+08:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/test/2017/01/01/test</loc>
+<lastmod>2017-01-01T00:00:00+08:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/blog/2017/02/28/org-jekyll-github</loc>
+<lastmod>2017-02-28T00:00:00+08:00</lastmod>
+</url>
+<url>
+<loc>http://localhost:4000/archive</loc>
+</url>
+<url>
+<loc>http://localhost:4000/categories</loc>
+</url>
+<url>
+<loc>http://localhost:4000/</loc>
+</url>
+<url>
+<loc>http://localhost:4000/pages</loc>
+</url>
+<url>
+<loc>http://localhost:4000/tags</loc>
+</url>
+<url>
+<loc>http://localhost:4000/404.html</loc>
+<lastmod>2017-02-28T13:56:01+08:00</lastmod>
+</url>
+</urlset>
