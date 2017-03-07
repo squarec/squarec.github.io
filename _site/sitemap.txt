@@ -9,9 +9,14 @@
 /search
 /sitemap.txt
 /tags
+/assets/css/style.css
 /History
 /feed.xml
+/2/
 
+/homelab/2017/03/07/esxi-upgrade
+/lessons/2017/03/07/jekyll-introduction-draft
+/homelab/2017/03/07/esxi-upgrade
 /blog/2017/02/28/org-jekyll-github
 /jekyll/update/2017/02/27/welcome-to-jekyll
 /test/2017/01/01/test

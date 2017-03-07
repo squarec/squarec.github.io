@@ -4,13 +4,63 @@
  <title>SF</title>
  <link href="/" rel="self"/>
  <link href=""/>
- <updated>2017-03-01T00:28:29+08:00</updated>
+ <updated>2017-03-07T19:29:47+08:00</updated>
  <id></id>
  <author>
    <name>Yitao Yao</name>
    <email></email>
  </author>
 
+ 
+ <entry>
+   <title>ESXi Upgrade</title>
+   <link href="/homelab/2017/03/07/esxi-upgrade"/>
+   <updated>2017-03-07T19:25:29+08:00</updated>
+   <id>/homelab/2017/03/07/esxi-upgrade</id>
+   <content type="html">&lt;ul&gt;
+  &lt;li&gt;
+    &lt;p&gt;ESXi Current Version
+&lt;a href=&quot;https://my.vmware.com/en/group/vmware/evalcenter?p=free-esxi6&quot;&gt;VMware vSphere Hypervisor 6.5 Download Center&lt;/a&gt;&lt;/p&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;p&gt;Before Upgrade&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Backup esxi configuration
+        &lt;ol&gt;
+          &lt;li&gt;&lt;a href=&quot;https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&amp;amp;cmd=displayKC&amp;amp;externalId=2042141&quot;&gt;How to back up ESXi host configuration (2042141)&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;https://www.vladan.fr/how-to-backup-esxi-4-1-configuration/&quot;&gt;How to backup ESXi configuration&lt;/a&gt;&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/li&gt;
+      &lt;li&gt;Reference&lt;br /&gt;
+&lt;a href=&quot;https://andersonwang.wordpress.com/2015/09/06/vmware-vma-5-5/&quot;&gt;vMA簡介&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+</content>
+ </entry>
+ 
+ <entry>
+   <title>Jekyll Introduction Draft</title>
+   <link href="/lessons/2017/03/07/jekyll-introduction-draft"/>
+   <updated>2017-03-07T09:46:27+08:00</updated>
+   <id>/lessons/2017/03/07/jekyll-introduction-draft</id>
+   <content type="html">
+&lt;p&gt;This is an example of a draft. Read more here: &lt;a href=&quot;http://jekyllrb.com/docs/drafts/&quot;&gt;http://jekyllrb.com/docs/drafts/&lt;/a&gt;&lt;/p&gt;
+</content>
+ </entry>
+ 
+ <entry>
+   <title>ESXi Upgrade</title>
+   <link href="/homelab/2017/03/07/esxi-upgrade"/>
+   <updated>2017-03-07T00:00:00+08:00</updated>
+   <id>/homelab/2017/03/07/esxi-upgrade</id>
+   <content type="html">&lt;ul&gt;
+  &lt;li&gt;Esxi Current Version&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://my.vmware.com/en/group/vmware/evalcenter?p=free-esxi6&quot;&gt;Esxi 6.5a&lt;/a&gt;&lt;/p&gt;
+</content>
+ </entry>
  
  <entry>
    <title>建立使用org格式的github with jekyll</title>
@@ -190,7 +240,7 @@ It was early January when six of us travelled up to &amp;#x2026;.
  </entry>
  
  <entry>
-   <title>Samba LDAP and TLS</title>
+   <title>LDAP, SAMBA (w/ TLS)</title>
    <link href="/homelab/2016/11/10/samba-and-ldap"/>
    <updated>2016-11-10T00:00:00+08:00</updated>
    <id>/homelab/2016/11/10/samba-and-ldap</id>

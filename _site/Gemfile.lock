@@ -19,12 +19,12 @@ GEM
     execjs (2.7.0)
     faraday (0.11.0)
       multipart-post (>= 1.2, < 3)
-    ffi (1.9.17)
+    ffi (1.9.18-x64-mingw32)
     forwardable-extended (2.6.0)
     gemoji (3.0.0)
-    github-pages (124)
+    github-pages (126)
       activesupport (= 4.2.7)
-      github-pages-health-check (= 1.3.1)
+      github-pages-health-check (= 1.3.3)
       jekyll (= 3.3.1)
       jekyll-avatar (= 0.4.2)
       jekyll-coffeescript (= 1.0.1)
@@ -65,7 +65,7 @@ GEM
       nokogiri (= 1.6.8.1)
       rouge (= 1.11.1)
       terminal-table (~> 1.4)
-    github-pages-health-check (1.3.1)
+    github-pages-health-check (1.3.3)
       addressable (~> 2.3)
       net-dns (~> 0.8)
       octokit (~> 4.0)
@@ -166,7 +166,7 @@ GEM
     minitest (5.10.1)
     multipart-post (2.0.0)
     net-dns (0.8.0)
-    nokogiri (1.6.8.1)
+    nokogiri (1.6.8.1-x64-mingw32)
       mini_portile2 (~> 2.1.0)
     octokit (4.6.2)
       sawyer (~> 0.8.0, >= 0.5.3)
@@ -192,7 +192,7 @@ GEM
     unicode-display_width (1.1.3)
 
 PLATFORMS
-  ruby
+  x64-mingw32
 
 DEPENDENCIES
   github-pages
@@ -201,7 +201,7 @@ DEPENDENCIES
   minima (~> 2.0)
 
 RUBY VERSION
-   ruby 2.4.0p0
+   ruby 2.3.1p112
 
 BUNDLED WITH
    1.14.5
