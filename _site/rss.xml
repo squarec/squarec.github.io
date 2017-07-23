@@ -2,63 +2,13 @@
 <rss version="2.0">
 <channel>
         <title>SF</title>
-        <description>SF - Yitao Yao</description>
+        <description>SF - </description>
         <link></link>
         <link></link>
-        <lastBuildDate>2017-03-07T19:29:47+08:00</lastBuildDate>
-        <pubDate>2017-03-07T19:29:47+08:00</pubDate>
+        <lastBuildDate>2017-07-23T17:47:28+08:00</lastBuildDate>
+        <pubDate>2017-07-23T17:47:28+08:00</pubDate>
         <ttl>1800</ttl>
 
-
-        <item>
-                <title>ESXi Upgrade</title>
-                <description>&lt;ul&gt;
-  &lt;li&gt;
-    &lt;p&gt;ESXi Current Version
-&lt;a href=&quot;https://my.vmware.com/en/group/vmware/evalcenter?p=free-esxi6&quot;&gt;VMware vSphere Hypervisor 6.5 Download Center&lt;/a&gt;&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;Before Upgrade&lt;/p&gt;
-    &lt;ul&gt;
-      &lt;li&gt;Backup esxi configuration
-        &lt;ol&gt;
-          &lt;li&gt;&lt;a href=&quot;https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&amp;amp;cmd=displayKC&amp;amp;externalId=2042141&quot;&gt;How to back up ESXi host configuration (2042141)&lt;/a&gt;&lt;/li&gt;
-          &lt;li&gt;&lt;a href=&quot;https://www.vladan.fr/how-to-backup-esxi-4-1-configuration/&quot;&gt;How to backup ESXi configuration&lt;/a&gt;&lt;/li&gt;
-        &lt;/ol&gt;
-      &lt;/li&gt;
-      &lt;li&gt;Reference&lt;br /&gt;
-&lt;a href=&quot;https://andersonwang.wordpress.com/2015/09/06/vmware-vma-5-5/&quot;&gt;vMA簡介&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;
-</description>
-                <link>/homelab/2017/03/07/esxi-upgrade</link>
-                <guid>/homelab/2017/03/07/esxi-upgrade</guid>
-                <pubDate>2017-03-07T19:25:29+08:00</pubDate>
-        </item>
-
-        <item>
-                <title>Jekyll Introduction Draft</title>
-                <description>
-&lt;p&gt;This is an example of a draft. Read more here: &lt;a href=&quot;http://jekyllrb.com/docs/drafts/&quot;&gt;http://jekyllrb.com/docs/drafts/&lt;/a&gt;&lt;/p&gt;
-</description>
-                <link>/lessons/2017/03/07/jekyll-introduction-draft</link>
-                <guid>/lessons/2017/03/07/jekyll-introduction-draft</guid>
-                <pubDate>2017-03-07T09:46:27+08:00</pubDate>
-        </item>
-
-        <item>
-                <title>ESXi Upgrade</title>
-                <description>&lt;ul&gt;
-  &lt;li&gt;Esxi Current Version&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;a href=&quot;https://my.vmware.com/en/group/vmware/evalcenter?p=free-esxi6&quot;&gt;Esxi 6.5a&lt;/a&gt;&lt;/p&gt;
-</description>
-                <link>/homelab/2017/03/07/esxi-upgrade</link>
-                <guid>/homelab/2017/03/07/esxi-upgrade</guid>
-                <pubDate>2017-03-07T00:00:00+08:00</pubDate>
-        </item>
 
         <item>
                 <title>建立使用org格式的github with jekyll</title>
@@ -162,8 +112,8 @@ to generate .html to publishing-directory/&lt;sub&gt;posts&lt;/sub&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 </description>
-                <link>/blog/2017/02/28/org-jekyll-github</link>
-                <guid>/blog/2017/02/28/org-jekyll-github</guid>
+                <link>/2017/02/28/org-jekyll-github/</link>
+                <guid>/2017/02/28/org-jekyll-github</guid>
                 <pubDate>2017-02-28T00:00:00+08:00</pubDate>
         </item>
 
@@ -184,8 +134,8 @@ to generate .html to publishing-directory/&lt;sub&gt;posts&lt;/sub&gt;
 &lt;p&gt;Check out the &lt;a href=&quot;http://jekyllrb.com/docs/home&quot;&gt;Jekyll docs&lt;/a&gt; for more info on how to get the most out of Jekyll. File all bugs/feature requests at &lt;a href=&quot;https://github.com/jekyll/jekyll&quot;&gt;Jekyll’s GitHub repo&lt;/a&gt;. If you have questions, you can ask them on &lt;a href=&quot;https://talk.jekyllrb.com/&quot;&gt;Jekyll Talk&lt;/a&gt;.&lt;/p&gt;
 
 </description>
-                <link>/jekyll/update/2017/02/27/welcome-to-jekyll</link>
-                <guid>/jekyll/update/2017/02/27/welcome-to-jekyll</guid>
+                <link>/2017/02/27/welcome-to-jekyll/</link>
+                <guid>/2017/02/27/welcome-to-jekyll</guid>
                 <pubDate>2017-02-27T01:19:42+08:00</pubDate>
         </item>
 
@@ -232,8 +182,8 @@ It was early January when six of us travelled up to &amp;#x2026;.
 &lt;/div&gt;
 &lt;/div&gt;
 </description>
-                <link>/test/2017/01/01/test</link>
-                <guid>/test/2017/01/01/test</guid>
+                <link>/2017/01/01/test/</link>
+                <guid>/2017/01/01/test</guid>
                 <pubDate>2017-01-01T00:00:00+08:00</pubDate>
         </item>
 
@@ -449,8 +399,8 @@ TBD
 &lt;h2 id=&quot;org062e81b&quot;&gt;&lt;span class=&quot;section-number-2&quot;&gt;7&lt;/span&gt; TLS&lt;/h2&gt;
 &lt;/div&gt;
 </description>
-                <link>/homelab/2016/11/10/samba-and-ldap</link>
-                <guid>/homelab/2016/11/10/samba-and-ldap</guid>
+                <link>/2016/11/10/samba-and-ldap/</link>
+                <guid>/2016/11/10/samba-and-ldap</guid>
                 <pubDate>2016-11-10T00:00:00+08:00</pubDate>
         </item>
 
