@@ -1,68 +1,737 @@
+<!DOCTYPE html>
+<html>
 
-layout: default
----
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<div class="page clearfix" index>
+    <title>SF</title>
+    <meta name="description" content="">
+
+    <link rel="shortcut icon" href="/favicon.ico?" type="image/x-icon">
+    <link rel="icon" href="/favicon.ico?" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.bootcss.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://at.alicdn.com/t/font_8v3czwksspqlg14i.css">
+    <link rel="stylesheet" href="/css/main.css ">
+    <link rel="canonical" href="http://localhost:4000/">
+    <link rel="alternate" type="application/rss+xml" title="SF" href="http://localhost:4000/feed.xml ">
+
+
+
+
+
+</head>
+
+
+  <body>
+
+    <header id="top">
+    <div class="wrapper">
+        <a href="/" class="brand">SF</a>
+        <small>My github based blog</small>
+        <button id="headerMenu" class="menu"><i class="fa fa-bars"></i></button>
+        <nav id="headerNav">
+            <ul>
+                <li>
+                    
+                    <a class="active" href="/">
+                        
+                        <i class="fa fa-home"></i>Home
+                    </a>
+                </li>
+
+                
+                    
+                    <li>
+                        
+                        <a href="/archive/">
+                        
+                            <i class="fa fa-archive"></i>Archives
+                        </a>
+                    </li>
+                    
+                
+                    
+                    <li>
+                        
+                        <a href="/category/">
+                        
+                            <i class="fa fa-th-list"></i>Categories
+                        </a>
+                    </li>
+                    
+                
+                    
+                    <li>
+                        
+                        <a href="/tag/">
+                        
+                            <i class="fa fa-tags"></i>Tags
+                        </a>
+                    </li>
+                    
+                
+                    
+                    <li>
+                        
+                        <a href="/collection/">
+                        
+                            <i class="fa fa-bookmark"></i>Collections
+                        </a>
+                    </li>
+                    
+                
+                    
+                    <li>
+                        
+                        <a href="/demo/">
+                        
+                            <i class="fa fa-play"></i>Demo
+                        </a>
+                    </li>
+                    
+                
+                    
+                    <li>
+                        
+                        <a href="/about/">
+                        
+                            <i class="fa fa-heart"></i>About
+                        </a>
+                    </li>
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+        <div class="page clearfix" index>
     <div class="left">
-        <h1>Welcome to SF's Blog!</h1>
-        <small>我的Github Pages</small>
+        <h1>Welcome to HyG's Blog!</h1>
+        <small>这里记录着我的前端学习之路</small>
         <hr>
         <ul>
-            {% for post in paginator.posts %}
+            
               <li>
                 <h2>
-                  <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+                  <a class="post-link" href="/2017/02/28/org-jekyll-github/">建立使用org格式的github with jekyll</a>
                 </h2>
                 <div class="label">
                     <div class="label-card">
-                        <i class="fa fa-calendar"></i>{{ post.date | date: "%F" }}
+                        <i class="fa fa-calendar"></i>2017-02-28
                     </div>
                     <div class="label-card">
-                        {% if post.author %}<i class="fa fa-user"></i>{{ post.author }}
-                        {% endif %}
+                        
                     </div>
                     <div class="label-card">
-                        {% if page.meta %}<i class="fa fa-key"></i>{{ page.meta }}  {% endif %}
-                    </div>
-
-                    <div class="label-card">
-                    {% include category.html %}
+                        
                     </div>
 
                     <div class="label-card">
-                    {% include tag.html %}
+                    
+
+
+<!-- <span class="point">•</span> -->
+<span class="categories">
+  <i class="fa fa-th-list"></i>
+  
+    
+        <a href="/category/#BLOG" title="Category: BLOG" rel="category">BLOG</a>
+    
+  
+
+  <!-- <span class="point">•</span> -->
+</span>
+
+
+                    </div>
+
+                    <div class="label-card">
+                    
+<!-- <span class="point">•</span> -->
+<span class="pageTag">
+  <i class="fa fa-tags"></i>
+  
+    
+        <a href="/tag/#blog" title="Tag: blog" rel="tag">blog</a>&nbsp;
+    
+        <a href="/tag/#org" title="Tag: org" rel="tag">org</a>&nbsp;
+    
+        <a href="/tag/#github" title="Tag: github" rel="tag">github</a>
+    
+  
+
+</span>
+
                     </div>
                 </div>
                 <div class="excerpt">
-                    {{post.excerpt}}
+                    <div id="outline-container-org1dbdd7b" class="outline-2">
+<h2 id="org1dbdd7b"><span class="section-number-2">1</span> 簡介</h2>
+<div class="outline-text-2" id="text-1">
+</div><div id="outline-container-org936c5b9" class="outline-3">
+<h3 id="org936c5b9"><span class="section-number-3">1.1</span> Jekyll and github</h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+single static page is suitble for technology blogging
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgc80dd49" class="outline-3">
+<h3 id="orgc80dd49"><span class="section-number-3">1.2</span> Org Mode</h3>
+<div class="outline-text-3" id="text-1-2">
+<p>
+Org mode is a more complcated markup language for write nots.
+</p>
+</div>
+</div>
+
+<div id="outline-container-org7611277" class="outline-3">
+<h3 id="org7611277"><span class="section-number-3">1.3</span> Org with Jekyll</h3>
+<div class="outline-text-3" id="text-1-3">
+<p>
+Jekyll預設會去轉換 Jekyll<sub>root</sub>/<sub>posts下的.md文建檔</sub>。若放在<sub>posts內的檔案為.html</sub>，其實也是可以直接套用的。不過這裡會有點修改以符合Jekyll。
+其中最重要的就是所謂的Jekyll matter。如下：
+</p>
+
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="o">---</span>
+<span class="ss">layout: </span><span class="n">post</span>
+<span class="ss">title: </span><span class="err">建立使用</span> <span class="n">org</span> <span class="err">格式的</span><span class="n">github</span> <span class="n">with</span> <span class="n">jekyll</span>
+<span class="ss">categories: </span><span class="no">BLOG</span>
+<span class="ss">tags: </span><span class="n">blog</span> <span class="n">org</span> <span class="n">github</span>
+<span class="o">---</span></code></pre></figure>
+<p>
+<br />
+</p>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org947e03d" class="outline-2">
+<h2 id="org947e03d"><span class="section-number-2">2</span> 建立環境</h2>
+<div class="outline-text-2" id="text-2">
+</div><div id="outline-container-org8fdfb09" class="outline-3">
+<h3 id="org8fdfb09"><span class="section-number-3">2.1</span> Jekyll + Github</h3>
+</div>
+<div id="outline-container-orgbec80d2" class="outline-3">
+<h3 id="orgbec80d2"><span class="section-number-3">2.2</span> org-mode publish</h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+Add config below to .emacs
+</p>
+<figure class="highlight"><pre><code class="language-lisp" data-lang="lisp">  ;; Org Publish to Stat Blog to Jekyll config Added 26 Mar 2015
+  ;; http://orgmode.org/worg/org-tutorials/org-jekyll.html
+  ;; Thanks to Ian BartoN
+  (setq org-publish-project-alist
+        '(
+          ("org-squarec"
+           ;; Path to your org files.
+           :base-directory "~/Documents/blog/org/"
+           :base-extension "org"
+
+           ;; Path to your Jekyll project.
+           :publishing-directory "~/Documents/blog/squarec.github.io/"
+           :recursive t
+           ;;:publishing-function org-publish-org-to-html
+           :publishing-function org-html-publish-to-html
+           :with-toc nil
+           :headline-levels 4
+           :auto-preamble nil
+           :auto-sitemap nil
+           :html-extension "html"
+           :table-of-contents nil
+           :section-numbers t
+           :html_head "&lt;link rel=\"stylesheet\" type=\"text/css\" href=\"../assets/themes/havee/css/style.css\" /&gt;"
+           :body-only t ;; Only export section between &lt;body&gt; &lt;/body&gt;
+           )
+
+          ("org-static-squarec"
+           :base-directory "~/Documents/blog/org/"
+           :base-extension "css\\|js\\|png\\|jpg\\|gif\\|pdf\\|mp3\\|ogg\\|swf\\|php"
+           :publishing-directory "~/Documents/blog/squarec.github.io/assets/"
+           :recursive t
+           :publishing-function org-publish-attachment)
+
+          ("combo" :components ("org-squarec" "org-static-squarec"))
+          ))</code></pre></figure>
+<p>
+then  use
+</p>
+<figure class="highlight"><pre><code class="language-lisp" data-lang="lisp">org-publish-all</code></pre></figure>
+<p>
+to generate .html to publishing-directory/<sub>posts</sub>
+</p>
+</div>
+</div>
+</div>
+
                 </div>
                 <div class="read-all">
-                    <a  href="{{ post.url | prepend: site.baseurl }}"><i class="fa fa-newspaper-o"></i>Read All</a>
+                    <a  href="/2017/02/28/org-jekyll-github/"><i class="fa fa-newspaper-o"></i>Read All</a>
                 </div>
                 <hr>
               </li>
-            {% endfor %}
+            
+              <li>
+                <h2>
+                  <a class="post-link" href="/2017/02/27/welcome-to-jekyll/">Welcome to Jekyll!</a>
+                </h2>
+                <div class="label">
+                    <div class="label-card">
+                        <i class="fa fa-calendar"></i>2017-02-27
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+
+                    <div class="label-card">
+                    
+
+
+<!-- <span class="point">•</span> -->
+<span class="categories">
+  <i class="fa fa-th-list"></i>
+  
+    
+        <a href="/category/#jekyll" title="Category: jekyll" rel="category">jekyll</a>&nbsp;
+    
+        <a href="/category/#update" title="Category: update" rel="category">update</a>
+    
+  
+
+  <!-- <span class="point">•</span> -->
+</span>
+
+
+                    </div>
+
+                    <div class="label-card">
+                    
+<!-- <span class="point">•</span> -->
+<span class="pageTag">
+  <i class="fa fa-tags"></i>
+  
+    
+  
+
+</span>
+
+                    </div>
+                </div>
+                <div class="excerpt">
+                    <p>You’ll find this post in your <code class="highlighter-rouge">_posts</code> directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run <code class="highlighter-rouge">jekyll serve</code>, which launches a web server and auto-regenerates your site when a file is updated.</p>
+
+<p>To add new posts, simply add a file in the <code class="highlighter-rouge">_posts</code> directory that follows the convention <code class="highlighter-rouge">YYYY-MM-DD-name-of-post.ext</code> and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.</p>
+
+<p>Jekyll also offers powerful support for code snippets:</p>
+
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="k">def</span> <span class="nf">print_hi</span><span class="p">(</span><span class="nb">name</span><span class="p">)</span>
+  <span class="nb">puts</span> <span class="s2">"Hi, </span><span class="si">#{</span><span class="nb">name</span><span class="si">}</span><span class="s2">"</span>
+<span class="k">end</span>
+<span class="n">print_hi</span><span class="p">(</span><span class="s1">'Tom'</span><span class="p">)</span>
+<span class="c1">#=&gt; prints 'Hi, Tom' to STDOUT.</span></code></pre></figure>
+
+<p>Check out the <a href="http://jekyllrb.com/docs/home">Jekyll docs</a> for more info on how to get the most out of Jekyll. File all bugs/feature requests at <a href="https://github.com/jekyll/jekyll">Jekyll’s GitHub repo</a>. If you have questions, you can ask them on <a href="https://talk.jekyllrb.com/">Jekyll Talk</a>.</p>
+
+
+                </div>
+                <div class="read-all">
+                    <a  href="/2017/02/27/welcome-to-jekyll/"><i class="fa fa-newspaper-o"></i>Read All</a>
+                </div>
+                <hr>
+              </li>
+            
+              <li>
+                <h2>
+                  <a class="post-link" href="/2017/01/01/test/">Benighted on the Ben.</a>
+                </h2>
+                <div class="label">
+                    <div class="label-card">
+                        <i class="fa fa-calendar"></i>2017-01-01
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+
+                    <div class="label-card">
+                    
+
+
+<!-- <span class="point">•</span> -->
+<span class="categories">
+  <i class="fa fa-th-list"></i>
+  
+    
+        <a href="/category/#test" title="Category: test" rel="category">test</a>
+    
+  
+
+  <!-- <span class="point">•</span> -->
+</span>
+
+
+                    </div>
+
+                    <div class="label-card">
+                    
+<!-- <span class="point">•</span> -->
+<span class="pageTag">
+  <i class="fa fa-tags"></i>
+  
+    
+  
+
+</span>
+
+                    </div>
+                </div>
+                <div class="excerpt">
+                    <div id="outline-container-orgfd6b4a6" class="outline-2">
+<h2 id="orgfd6b4a6"><span class="section-number-2">1</span> Chapter one</h2>
+<div class="outline-text-2" id="text-1">
+<p>
+It was early January when six of us travelled up to &#x2026;.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">&#xa0;</th>
+<th scope="col" class="org-right">X</th>
+<th scope="col" class="org-right">Y</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">A</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+</tr>
+
+<tr>
+<td class="org-left">B</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+                </div>
+                <div class="read-all">
+                    <a  href="/2017/01/01/test/"><i class="fa fa-newspaper-o"></i>Read All</a>
+                </div>
+                <hr>
+              </li>
+            
+              <li>
+                <h2>
+                  <a class="post-link" href="/2016/11/10/samba-and-ldap/">LDAP, SAMBA (w/ TLS)</a>
+                </h2>
+                <div class="label">
+                    <div class="label-card">
+                        <i class="fa fa-calendar"></i>2016-11-10
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+
+                    <div class="label-card">
+                    
+
+
+<!-- <span class="point">•</span> -->
+<span class="categories">
+  <i class="fa fa-th-list"></i>
+  
+    
+        <a href="/category/#HomeLab" title="Category: HomeLab" rel="category">HomeLab</a>
+    
+  
+
+  <!-- <span class="point">•</span> -->
+</span>
+
+
+                    </div>
+
+                    <div class="label-card">
+                    
+<!-- <span class="point">•</span> -->
+<span class="pageTag">
+  <i class="fa fa-tags"></i>
+  
+    
+        <a href="/tag/#ldap" title="Tag: ldap" rel="tag">ldap</a>
+    
+  
+
+</span>
+
+                    </div>
+                </div>
+                <div class="excerpt">
+                    <div id="outline-container-orgd80f68e" class="outline-2">
+<h2 id="orgd80f68e"><span class="section-number-2">1</span> Introduction</h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Build a bare-mental environment with on central LDAP server 
+which provide user information for samba and unix
+</p>
+</div>
+</div>
+<div id="outline-container-orge3d6397" class="outline-2">
+<h2 id="orge3d6397"><span class="section-number-2">2</span> Setup</h2>
+<div class="outline-text-2" id="text-2">
+<p>
+The Homelab environment is consisted as:
+</p>
+<ul class="org-ul">
+<li>ESXi 6.0</li>
+<li>Ubuntu</li>
+<li>Windows 10</li>
+<li>FreeNAS</li>
+<li>CenOS</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org60c79cf" class="outline-2">
+<h2 id="org60c79cf"><span class="section-number-2">3</span> Summary:</h2>
+<div class="outline-text-2" id="text-3">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">VM</th>
+<th scope="col" class="org-right">Version</th>
+<th scope="col" class="org-left">function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">UBUNTU</td>
+<td class="org-right">16.04 TLS</td>
+<td class="org-left">Main linux server running LDAP</td>
+</tr>
+
+<tr>
+<td class="org-left">FREENAS</td>
+<td class="org-right">9.10</td>
+<td class="org-left">Main File server for home dir and SAMBA Sharing</td>
+</tr>
+
+<tr>
+<td class="org-left">Windows</td>
+<td class="org-right">10</td>
+<td class="org-left">Main windows app server</td>
+</tr>
+
+<tr>
+<td class="org-left">CentOS</td>
+<td class="org-right">5.8</td>
+<td class="org-left">Test Purpose</td>
+</tr>
+
+<tr>
+<td class="org-left">pfsense</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">Router OS</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div id="outline-container-org957b8c1" class="outline-2">
+<h2 id="org957b8c1"><span class="section-number-2">4</span> Purpose</h2>
+<div class="outline-text-2" id="text-4">
+<ul class="org-ul">
+<li>LDPA on Ubuntu for account central control.</li>
+<li>Ubuntu is PDC to share LDAP info fenu No modifier (work as command)</li>
+<li>FreeNAS Samba Server</li>
+<li>FreeNAS provide NFS Home directory sharing and Samba Server</li>
+<li>FreeNAS is DC and join main PDC on Ubuntu to get LDAP info for Samba</li>
+<li>Unix-like machine use Ubuntu LDAP to get POSIX info and allow user login</li>
+<li>TODO: autofs is used to auto mount NFS share on each machine</li>
+</ul>
+
+<p>
+-&#x2014;
+</p>
+</div>
+</div>
+
+<div id="outline-container-org381fbea" class="outline-2">
+<h2 id="org381fbea"><span class="section-number-2">5</span> LDAP and SAMBA</h2>
+<div class="outline-text-2" id="text-5">
+<ul class="org-ul">
+<li>Reference</li>
+<li>[Ubuntu doc: LDAP Server](<a href="https://help.ubuntu.com/lts/serverguide/openldap-server.html">https://help.ubuntu.com/lts/serverguide/openldap-server.html</a>){:target="*blank"}</li>
+
+<li>[Ubuntu doc: LDAP and Samba](<a href="https://help.ubuntu.com/lts/serverguide/samba-ldap.html">https://help.ubuntu.com/lts/serverguide/samba-ldap.html</a>){:target="*blank"}</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgd0bd5bc" class="outline-2">
+<h2 id="orgd0bd5bc"><span class="section-number-2">6</span> LDAP</h2>
+<div class="outline-text-2" id="text-6">
+<ul class="org-ul">
+<li>Install LDAP software</li>
+</ul>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">sudo apt install slapd ldap-utils</code></pre></figure>
+
+<ul class="org-ul">
+<li>LDAP configure database structure</li>
+</ul>
+
+<p>
+This is what the slapd-config database/DIT looks like
+</p>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">    /etc/ldap/slapd.d/
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>module<span class="o">{</span>0<span class="o">}</span>.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>0<span class="o">}</span>core.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>1<span class="o">}</span>cosine.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>2<span class="o">}</span>nis.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema/cn<span class="o">={</span>3<span class="o">}</span>inetorgperson.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/cn<span class="o">=</span>schema.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcBackend<span class="o">={</span>0<span class="o">}</span>hdb.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcDatabase<span class="o">={</span>0<span class="o">}</span>config.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcDatabase<span class="o">={</span>-1<span class="o">}</span>frontend.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config/olcDatabase<span class="o">={</span>1<span class="o">}</span>hdb.ldif
+    /etc/ldap/slapd.d/cn<span class="o">=</span>config.ldif</code></pre></figure>
+
+<ul class="org-ul">
+<li>Modifying/Populating Database</li>
+</ul>
+<p>
+Creating LDIF file like this:
+</p>
+
+<figure class="highlight"><pre><code class="language-linux" data-lang="linux">adn: ou=People,dc=example,dc=com
+objectClass: organizationalUnit
+ou: People
+
+dn: ou=Groups,dc=example,dc=com
+objectClass: organizationalUnit
+ou: Groups
+
+dn: cn=miners,ou=Groups,dc=example,dc=com
+objectClass: posixGroup
+cn: miners
+gidNumber: 5000
+
+dn: uid=john,ou=People,dc=example,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: john
+sn: Doe
+givenName: John
+cn: John Doe
+displayName: John Doe
+uidNumber: 10000
+gidNumber: 5000
+userPassword: johnldap
+gecos: John Doe
+loginShell: /bin/bash
+homeDirectory: /home/john</code></pre></figure>
+
+
+<p>
+Add the content
+</p>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">ldapadd -x -D <span class="nv">cn</span><span class="o">=</span>admin,dc<span class="o">=</span>example,dc<span class="o">=</span>com -W -f add_content.ldif</code></pre></figure>
+
+<p>
+Check the result
+</p>
+
+<figure class="highlight"><pre><code class="language-bash" data-lang="bash">ldapsearch -x -LLL -b <span class="nv">dc</span><span class="o">=</span>example,dc<span class="o">=</span>com <span class="s1">'uid=john'</span> cn gidNumber</code></pre></figure>
+
+<p>
+It's suggest to use [phpldapadmin](<a href="http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page">http://phpldapadmin.sourceforge.net/wiki/index.php/Main_Page</a>){:target="*blank"}
+to handle LDAP database
+</p>
+
+<ul class="org-ul">
+<li>User permission control</li>
+</ul>
+<p>
+TBD
+</p>
+</div>
+</div>
+
+<div id="outline-container-org062e81b" class="outline-2">
+<h2 id="org062e81b"><span class="section-number-2">7</span> TLS</h2>
+</div>
+
+                </div>
+                <div class="read-all">
+                    <a  href="/2016/11/10/samba-and-ldap/"><i class="fa fa-newspaper-o"></i>Read All</a>
+                </div>
+                <hr>
+              </li>
+            
         </ul>
 
 
 
         <!-- Pagination links -->
         <div class="pagination">
-          {% if paginator.previous_page %}
-            <a href="/index.html" class="previous"><i class="fa fa-angle-double-left"></i></a>
-            <a href="{{ paginator.previous_page_path | prepend: site.baseurl }}" class="previous"><i class="fa fa-angle-left"></i></a>
-          {% else %}
+          
             <span class="previous disable"><i class="fa fa-angle-double-left"></i></span>
             <span class="previous disable"><i class="fa fa-angle-left"></i></span>
-          {% endif %}
-          <span class="page_number ">{{ paginator.page }}/{{ paginator.total_pages }}</span>
-          {% if paginator.next_page %}
-            <a href="{{ paginator.next_page_path }}" class="next"><i class="fa fa-angle-right"></i></a>
-            <a href="{{ site.baseurl }}/page{{ paginator.total_pages }}" class="next"><i class="fa fa-angle-double-right"></i></a>
-          {% else %}
+          
+          <span class="page_number ">1/1</span>
+          
             <span class="next disable"><i class="fa fa-angle-right"></i></span>
             <span class="next disable"><i class="fa fa-angle-double-right"></i></span>
-          {% endif %}
+          
         </div>
     </div>
     <!-- <button class="anchor"><i class="fa fa-anchor"></i></button> -->
@@ -74,9 +743,15 @@ layout: default
                     Recent Posts
                 </div>
                 <ul class="content-ul" recent>
-                    {% for post in site.posts offset: 0 limit: 10  %}
-                        <li><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></li>
-                    {% endfor %}
+                    
+                        <li><a href="/2017/02/28/org-jekyll-github/">建立使用org格式的github with jekyll</a></li>
+                    
+                        <li><a href="/2017/02/27/welcome-to-jekyll/">Welcome to Jekyll!</a></li>
+                    
+                        <li><a href="/2017/01/01/test/">Benighted on the Ben.</a></li>
+                    
+                        <li><a href="/2016/11/10/samba-and-ldap/">LDAP, SAMBA (w/ TLS)</a></li>
+                    
                 </ul>
             </div>
 
@@ -87,16 +762,52 @@ layout: default
                     Categories
                 </div>
                 <ul class="content-ul" cate>
-                    {% for category in site.categories %}
+                    
                     <li>
-                        <a href="{{ root_url }}/{{ site.category_dir }}#{{ category | first }}" class="categories-list-item" cate="{{ category | first }}">
+                        <a href="/category/#HomeLab" class="categories-list-item" cate="HomeLab">
                             <span class="name">
-                                {{ category | first }}
+                                HomeLab
                             </span>
-                            <span class="badge">{{ category | last | size }}</span>
+                            <span class="badge">1</span>
                         </a>
                     </li>
-                    {% endfor %}
+                    
+                    <li>
+                        <a href="/category/#test" class="categories-list-item" cate="test">
+                            <span class="name">
+                                test
+                            </span>
+                            <span class="badge">1</span>
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/category/#jekyll" class="categories-list-item" cate="jekyll">
+                            <span class="name">
+                                jekyll
+                            </span>
+                            <span class="badge">1</span>
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/category/#update" class="categories-list-item" cate="update">
+                            <span class="name">
+                                update
+                            </span>
+                            <span class="badge">1</span>
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/category/#BLOG" class="categories-list-item" cate="BLOG">
+                            <span class="name">
+                                BLOG
+                            </span>
+                            <span class="badge">1</span>
+                        </a>
+                    </li>
+                    
                 </ul>
             </div>
             <!-- 其他div框放到这里 -->
@@ -106,41 +817,42 @@ layout: default
                     Tags
                 </div>
                 <div class="tags-cloud">
-                    {% assign first = site.tags.first %}
-                    {% assign max = first[1].size %}
-                    {% assign min = max %}
-                    {% for tag in site.tags offset:1 %}
-                      {% if tag[1].size > max %}
-                        {% assign max = tag[1].size %}
-                      {% elsif tag[1].size < min %}
-                        {% assign min = tag[1].size %}
-                      {% endif %}
-                    {% endfor %}
+                    
+                    
+                    
+                    
 
-                    {% if max == min %}
-                        {% assign diff = 1 %}
-                    {% else %}
-                        {% assign diff = max | minus: min %}
-                    {% endif %}
+                    
 
-                    {% for tag in site.tags %}
-                      {% assign temp = tag[1].size | minus: min | times: 36 | divided_by: diff %}
-                      {% assign base = temp | divided_by: 4 %}
-                      {% assign remain = temp | modulo: 4 %}
-                      {% if remain == 0 %}
-                        {% assign size = base | plus: 9 %}
-                      {% elsif remain == 1 or remain == 2 %}
-                        {% assign size = base | plus: 9 | append: '.5' %}
-                      {% else %}
-                        {% assign size = base | plus: 10 %}
-                      {% endif %}
-                      {% if remain == 0 or remain == 1 %}
-                        {% assign color = 9 | minus: base %}
-                      {% else %}
-                        {% assign color = 8 | minus: base %}
-                      {% endif %}
-                      <a href="{{ root_url }}/{{ site.tag_dir }}#{{ tag[0] }}" style="font-size: {{ size }}pt; color: #{{ color }}{{ color }}{{ color }};">{{ tag[0] }}</a>
-                    {% endfor %}
+                    
+                      
+                      
+                      
+                      
+                      
+                      <a href="/tag/#ldap" style="font-size: 9pt; color: #999;">ldap</a>
+                    
+                      
+                      
+                      
+                      
+                      
+                      <a href="/tag/#blog" style="font-size: 9pt; color: #999;">blog</a>
+                    
+                      
+                      
+                      
+                      
+                      
+                      <a href="/tag/#org" style="font-size: 9pt; color: #999;">org</a>
+                    
+                      
+                      
+                      
+                      
+                      
+                      <a href="/tag/#github" style="font-size: 9pt; color: #999;">github</a>
+                    
                 </div>
             </div>
 
@@ -156,5 +868,56 @@ layout: default
         </div>
     </div>
 </div>
-<!-- <script src="{{ "/js/scroll.min.js " | prepend: site.baseurl }}" charset="utf-8"></script> -->
-<!-- <script src="{{ "/js/pageContent.js " | prepend: site.baseurl }}" charset="utf-8"></script> -->
+<!-- <script src="/js/scroll.min.js " charset="utf-8"></script> -->
+<!-- <script src="/js/pageContent.js " charset="utf-8"></script> -->
+
+
+    <footer class="site-footer">
+
+
+    <div class="wrapper">
+
+        <p class="description">
+             Best Way to keep knowledge is writing it. 
+        </p>
+        <p class="contact">
+            Contact me at: 
+            <a href="https://github.com/squarec" title="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>  
+            <a href="mailto:sfchen@sfchen.com" title="email"><i class="fa fa-envelope-o" aria-hidden="true"></i></a>    
+            <a href="https://twitter.com/sfchen99" title="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>  
+            <a href="https://www.facebook.com/sf.chen" title="Facebook"><i class="fa fa-facebook-official" aria-hidden="true"></i></a>    
+        </p>
+        <p>
+            本站总访问量<span id="busuanzi_value_site_pv"></span>次，本站访客数<span id="busuanzi_value_site_uv"></span>人次，本文总阅读量<span id="busuanzi_value_page_pv"></span>次
+        </p>
+        <p class="power">
+            <span>
+                Site powered by <a href="https://jekyllrb.com/">Jekyll</a> & <a href="https://pages.github.com/">Github Pages</a>.
+            </span>
+            <span>
+                Theme designed by <a href="https://github.com/Gaohaoyang">HyG</a>.
+            </span>
+        </p>
+    </div>
+</footer>
+<script async src="https://dn-lbstatics.qbox.me/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+    <div class="back-to-top">
+    <a href="#top" data-scroll>
+        <i class="fa fa-arrow-up" aria-hidden="true"></i>
+    </a>
+</div>
+
+    <script src=" /js/main.js " charset="utf-8"></script>
+    <script src=" /js/smooth-scroll.min.js " charset="utf-8"></script>
+    <script type="text/javascript">
+      smoothScroll.init({
+        speed: 500, // Integer. How fast to complete the scroll in milliseconds
+        easing: 'easeInOutCubic', // Easing pattern to use
+        offset: 20, // Integer. How far to offset the scrolling anchor location in pixels
+      });
+    </script>
+    <!-- <script src=" /js/scroll.min.js " charset="utf-8"></script> -->
+  </body>
+
+</html>
