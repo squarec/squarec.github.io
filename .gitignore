@@ -1,10 +1,6 @@
-_theme_packages/*
-
-Thumbs.db
+_site
+.sass-cache
+.jekyll-metadata
+.vscode
+.idea
 .DS_Store
-
-!.gitkeep
-
-.rbenv-version
-.rvmrc
-*.lock
