@@ -63,6 +63,12 @@
                     
                 
                     
+                
+                    
+                
+                    
+                
+                    
                     <li>
                         
                         <a href="/tag/">
@@ -110,6 +116,74 @@
         <small>Try to Keep Learning</small>
         <hr>
         <ul>
+            
+              <li>
+                <h2>
+                  <a class="post-link" href="/2017/07/24/jekyll-read_more/">Jekyll read more plugin</a>
+                </h2>
+                <div class="label">
+                    <div class="label-card">
+                        <i class="fa fa-calendar"></i>2017-07-24
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+                    <div class="label-card">
+                        
+                    </div>
+
+                    <div class="label-card">
+                    
+
+
+<!-- <span class="point">•</span> -->
+<span class="categories">
+  <i class="fa fa-th-list"></i>
+  
+    
+        <a href="/category/#Jekyll" title="Category: Jekyll" rel="category">Jekyll</a>
+    
+  
+
+  <!-- <span class="point">•</span> -->
+</span>
+
+
+                    </div>
+
+                    <div class="label-card">
+                    
+<!-- <span class="point">•</span> -->
+<span class="pageTag">
+  <i class="fa fa-tags"></i>
+  
+    
+        <a href="/tag/#Jekyll" title="Tag: Jekyll" rel="tag">Jekyll</a>
+    
+  
+
+</span>
+
+                    </div>
+                </div>
+                <div class="excerpt">
+                    <h2 id="jekyll-如何實現-read-more功能">Jekyll 如何實現 Read More功能</h2>
+<h3 id="使用-plugin-excerpt">使用 <em>Plugin: excerpt</em></h3>
+
+<p>可能是因為這個功能太常用了，Jekyll 有excerpt這個plugin來實現Read more功能</p>
+
+<p>在_config.yml里，指定文章Read More的分隔關鍵字，例如：</p>
+<div class="highlighter-rouge"><pre class="highlight"><code>excerpt_separator:  "\n\n\n\n"
+</code></pre>
+</div>
+
+
+                </div>
+                <div class="read-all">
+                    <a  href="/2017/07/24/jekyll-read_more/"><i class="fa fa-newspaper-o"></i>Read All</a>
+                </div>
+                <hr>
+              </li>
             
               <li>
                 <h2>
@@ -165,105 +239,13 @@
                     </div>
                 </div>
                 <div class="excerpt">
-                    <div id="outline-container-org1dbdd7b" class="outline-2">
-<h2 id="org1dbdd7b"><span class="section-number-2">1</span> 簡介</h2>
-<div class="outline-text-2" id="text-1">
-</div><div id="outline-container-org936c5b9" class="outline-3">
-<h3 id="org936c5b9"><span class="section-number-3">1.1</span> Jekyll and github</h3>
-<div class="outline-text-3" id="text-1-1">
-<p>
-single static page is suitble for technology blogging
-</p>
-</div>
-</div>
+                    <h1 id="簡介">簡介</h1>
+<h2 id="jekyll-and-github">Jekyll and github</h2>
+<p>Single static page is suitble for technology blogging</p>
+<h2 id="org-mode">Org Mode</h2>
+<p>Org mode is a more complcated markup language for write nots.
+Jekyll預設會去轉換 Jekyllroot/posts下的.md文建檔。若放在posts內的檔案為.html，其實也是可以直接套用的。不過這裡會有點修改以符合Jekyll。 其中最重要的就是所謂的Jekyll matter。</p>
 
-<div id="outline-container-orgc80dd49" class="outline-3">
-<h3 id="orgc80dd49"><span class="section-number-3">1.2</span> Org Mode</h3>
-<div class="outline-text-3" id="text-1-2">
-<p>
-Org mode is a more complcated markup language for write nots.
-</p>
-</div>
-</div>
-
-<div id="outline-container-org7611277" class="outline-3">
-<h3 id="org7611277"><span class="section-number-3">1.3</span> Org with Jekyll</h3>
-<div class="outline-text-3" id="text-1-3">
-<p>
-Jekyll預設會去轉換 Jekyll<sub>root</sub>/<sub>posts下的.md文建檔</sub>。若放在<sub>posts內的檔案為.html</sub>，其實也是可以直接套用的。不過這裡會有點修改以符合Jekyll。
-其中最重要的就是所謂的Jekyll matter。如下：
-</p>
-
-<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="o">---</span>
-<span class="ss">layout: </span><span class="n">post</span>
-<span class="ss">title: </span><span class="err">建立使用</span> <span class="n">org</span> <span class="err">格式的</span><span class="n">github</span> <span class="n">with</span> <span class="n">jekyll</span>
-<span class="ss">categories: </span><span class="no">BLOG</span>
-<span class="ss">tags: </span><span class="n">blog</span> <span class="n">org</span> <span class="n">github</span>
-<span class="o">---</span></code></pre></figure>
-<p>
-<br />
-</p>
-</div>
-</div>
-</div>
-
-<div id="outline-container-org947e03d" class="outline-2">
-<h2 id="org947e03d"><span class="section-number-2">2</span> 建立環境</h2>
-<div class="outline-text-2" id="text-2">
-</div><div id="outline-container-org8fdfb09" class="outline-3">
-<h3 id="org8fdfb09"><span class="section-number-3">2.1</span> Jekyll + Github</h3>
-</div>
-<div id="outline-container-orgbec80d2" class="outline-3">
-<h3 id="orgbec80d2"><span class="section-number-3">2.2</span> org-mode publish</h3>
-<div class="outline-text-3" id="text-2-2">
-<p>
-Add config below to .emacs
-</p>
-<figure class="highlight"><pre><code class="language-lisp" data-lang="lisp">  ;; Org Publish to Stat Blog to Jekyll config Added 26 Mar 2015
-  ;; http://orgmode.org/worg/org-tutorials/org-jekyll.html
-  ;; Thanks to Ian BartoN
-  (setq org-publish-project-alist
-        '(
-          ("org-squarec"
-           ;; Path to your org files.
-           :base-directory "~/Documents/blog/org/"
-           :base-extension "org"
-
-           ;; Path to your Jekyll project.
-           :publishing-directory "~/Documents/blog/squarec.github.io/"
-           :recursive t
-           ;;:publishing-function org-publish-org-to-html
-           :publishing-function org-html-publish-to-html
-           :with-toc nil
-           :headline-levels 4
-           :auto-preamble nil
-           :auto-sitemap nil
-           :html-extension "html"
-           :table-of-contents nil
-           :section-numbers t
-           :html_head "&lt;link rel=\"stylesheet\" type=\"text/css\" href=\"../assets/themes/havee/css/style.css\" /&gt;"
-           :body-only t ;; Only export section between &lt;body&gt; &lt;/body&gt;
-           )
-
-          ("org-static-squarec"
-           :base-directory "~/Documents/blog/org/"
-           :base-extension "css\\|js\\|png\\|jpg\\|gif\\|pdf\\|mp3\\|ogg\\|swf\\|php"
-           :publishing-directory "~/Documents/blog/squarec.github.io/assets/"
-           :recursive t
-           :publishing-function org-publish-attachment)
-
-          ("combo" :components ("org-squarec" "org-static-squarec"))
-          ))</code></pre></figure>
-<p>
-then  use
-</p>
-<figure class="highlight"><pre><code class="language-lisp" data-lang="lisp">org-publish-all</code></pre></figure>
-<p>
-to generate .html to publishing-directory/<sub>posts</sub>
-</p>
-</div>
-</div>
-</div>
 
                 </div>
                 <div class="read-all">
@@ -315,8 +297,6 @@ to generate .html to publishing-directory/<sub>posts</sub>
   <i class="fa fa-tags"></i>
   
     
-        <a href="/tag/#jekyll" title="Tag: jekyll" rel="tag">jekyll</a>
-    
   
 
 </span>
@@ -328,116 +308,10 @@ to generate .html to publishing-directory/<sub>posts</sub>
 
 <p>To add new posts, simply add a file in the <code class="highlighter-rouge">_posts</code> directory that follows the convention <code class="highlighter-rouge">YYYY-MM-DD-name-of-post.ext</code> and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.</p>
 
-<p>Jekyll also offers powerful support for code snippets:</p>
-
-<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="k">def</span> <span class="nf">print_hi</span><span class="p">(</span><span class="nb">name</span><span class="p">)</span>
-  <span class="nb">puts</span> <span class="s2">"Hi, </span><span class="si">#{</span><span class="nb">name</span><span class="si">}</span><span class="s2">"</span>
-<span class="k">end</span>
-<span class="n">print_hi</span><span class="p">(</span><span class="s1">'Tom'</span><span class="p">)</span>
-<span class="c1">#=&gt; prints 'Hi, Tom' to STDOUT.</span></code></pre></figure>
-
-<p>Check out the <a href="http://jekyllrb.com/docs/home">Jekyll docs</a> for more info on how to get the most out of Jekyll. File all bugs/feature requests at <a href="https://github.com/jekyll/jekyll">Jekyll’s GitHub repo</a>. If you have questions, you can ask them on <a href="https://talk.jekyllrb.com/">Jekyll Talk</a>.</p>
-
 
                 </div>
                 <div class="read-all">
                     <a  href="/2017/02/27/welcome-to-jekyll/"><i class="fa fa-newspaper-o"></i>Read All</a>
-                </div>
-                <hr>
-              </li>
-            
-              <li>
-                <h2>
-                  <a class="post-link" href="/2017/01/01/test/">Benighted on the Ben.</a>
-                </h2>
-                <div class="label">
-                    <div class="label-card">
-                        <i class="fa fa-calendar"></i>2017-01-01
-                    </div>
-                    <div class="label-card">
-                        
-                    </div>
-                    <div class="label-card">
-                        
-                    </div>
-
-                    <div class="label-card">
-                    
-
-
-<!-- <span class="point">•</span> -->
-<span class="categories">
-  <i class="fa fa-th-list"></i>
-  
-    
-        <a href="/category/#test" title="Category: test" rel="category">test</a>
-    
-  
-
-  <!-- <span class="point">•</span> -->
-</span>
-
-
-                    </div>
-
-                    <div class="label-card">
-                    
-<!-- <span class="point">•</span> -->
-<span class="pageTag">
-  <i class="fa fa-tags"></i>
-  
-    
-  
-
-</span>
-
-                    </div>
-                </div>
-                <div class="excerpt">
-                    <div id="outline-container-orgfd6b4a6" class="outline-2">
-<h2 id="orgfd6b4a6"><span class="section-number-2">1</span> Chapter one</h2>
-<div class="outline-text-2" id="text-1">
-<p>
-It was early January when six of us travelled up to &#x2026;.
-</p>
-
-<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
-
-
-<colgroup>
-<col  class="org-left" />
-
-<col  class="org-right" />
-
-<col  class="org-right" />
-</colgroup>
-<thead>
-<tr>
-<th scope="col" class="org-left">&#xa0;</th>
-<th scope="col" class="org-right">X</th>
-<th scope="col" class="org-right">Y</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="org-left">A</td>
-<td class="org-right">1</td>
-<td class="org-right">2</td>
-</tr>
-
-<tr>
-<td class="org-left">B</td>
-<td class="org-right">3</td>
-<td class="org-right">4</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-
-                </div>
-                <div class="read-all">
-                    <a  href="/2017/01/01/test/"><i class="fa fa-newspaper-o"></i>Read All</a>
                 </div>
                 <hr>
               </li>
@@ -736,11 +610,11 @@ TBD
                 </div>
                 <ul class="content-ul" recent>
                     
+                        <li><a href="/2017/07/24/jekyll-read_more/">Jekyll read more plugin</a></li>
+                    
                         <li><a href="/2017/02/28/org-jekyll-github/">建立使用org格式的github with jekyll</a></li>
                     
                         <li><a href="/2017/02/27/welcome-to-jekyll/">Welcome to Jekyll!</a></li>
-                    
-                        <li><a href="/2017/01/01/test/">Benighted on the Ben.</a></li>
                     
                         <li><a href="/2016/11/10/samba-and-ldap/">LDAP, SAMBA (w/ TLS)</a></li>
                     
@@ -759,15 +633,6 @@ TBD
                         <a href="/category/#HomeLab" class="categories-list-item" cate="HomeLab">
                             <span class="name">
                                 HomeLab
-                            </span>
-                            <span class="badge">1</span>
-                        </a>
-                    </li>
-                    
-                    <li>
-                        <a href="/category/#test" class="categories-list-item" cate="test">
-                            <span class="name">
-                                test
                             </span>
                             <span class="badge">1</span>
                         </a>
@@ -795,6 +660,15 @@ TBD
                         <a href="/category/#BLOG" class="categories-list-item" cate="BLOG">
                             <span class="name">
                                 BLOG
+                            </span>
+                            <span class="badge">1</span>
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/category/#Jekyll" class="categories-list-item" cate="Jekyll">
+                            <span class="name">
+                                Jekyll
                             </span>
                             <span class="badge">1</span>
                         </a>
@@ -829,13 +703,6 @@ TBD
                       
                       
                       
-                      <a href="/tag/#jekyll" style="font-size: 9pt; color: #999;">jekyll</a>
-                    
-                      
-                      
-                      
-                      
-                      
                       <a href="/tag/#blog" style="font-size: 9pt; color: #999;">blog</a>
                     
                       
@@ -851,6 +718,13 @@ TBD
                       
                       
                       <a href="/tag/#github" style="font-size: 9pt; color: #999;">github</a>
+                    
+                      
+                      
+                      
+                      
+                      
+                      <a href="/tag/#Jekyll" style="font-size: 9pt; color: #999;">Jekyll</a>
                     
                 </div>
             </div>
