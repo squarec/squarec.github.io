@@ -5,8 +5,8 @@
     <description></description>
     <link>http://localhost:4000/</link>
     <atom:link href="http://localhost:4000/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 23 Jul 2017 17:47:28 +0800</pubDate>
-    <lastBuildDate>Sun, 23 Jul 2017 17:47:28 +0800</lastBuildDate>
+    <pubDate>Sun, 23 Jul 2017 18:35:19 +0800</pubDate>
+    <lastBuildDate>Sun, 23 Jul 2017 18:35:19 +0800</lastBuildDate>
     <generator>Jekyll v3.5.1</generator>
     
       <item>
@@ -146,6 +146,8 @@ Check out the &lt;a href=&quot;http://jekyllrb.com/docs/home&quot;&gt;Jekyll doc
         <pubDate>Mon, 27 Feb 2017 01:19:42 +0800</pubDate>
         <link>http://localhost:4000/2017/02/27/welcome-to-jekyll/</link>
         <guid isPermaLink="true">http://localhost:4000/2017/02/27/welcome-to-jekyll/</guid>
+        
+        <category>jekyll</category>
         
         
         <category>jekyll</category>
