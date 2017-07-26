@@ -14,9 +14,7 @@ tags: Jekyll
 ```
 excerpt_separator:  "\n\n\n\n"
 ```
-
-
-
+<!--more-->
 
 ### 修改index.html
 加入
