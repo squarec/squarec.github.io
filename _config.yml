@@ -18,9 +18,9 @@ twitter_username: sfchen99
 facebook_username: sf.chen
 github_username:  squarec
 email: sfchen@sfchen.com
-weibo_username: 
-zhihu_username: 
-linkedIn_username: 
+weibo_username:
+zhihu_username:
+linkedIn_username:
 dribbble_username:
 
 description_footer: Best Way to keep knowledge is writing it.
@@ -36,7 +36,7 @@ disqus_shortname: sf_chen
 # hm.src = "//hm.baidu.com/hm.js?xxxxxxxxxxxx";
 # xxxxx字符串
 #baidu_tongji_id: cf8506e0ef223e57ff6239944e5d46a4
-google_analytics_id: 
+google_analytics_id:
 
 # Build settings
 markdown: kramdown
