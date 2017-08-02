@@ -9,6 +9,7 @@ tags : Investment Portofolio
 1. [為什麼做海外資產配置時，美國房地產信托基金（REIT）是個很好的選擇？](http://www.gegugu.com/2016/08/27/11642.html)
 
 # 資產配置
+<!--more-->
 ## - 工具
 ### - ETF
 - 股票型

@@ -11,9 +11,7 @@ Single static page is suitble for technology blogging
 ## Org Mode
 Org mode is a more complcated markup language for write nots.
 Jekyll預設會去轉換 Jekyllroot/posts下的.md文建檔。若放在posts內的檔案為.html，其實也是可以直接套用的。不過這裡會有點修改以符合Jekyll。 其中最重要的就是所謂的Jekyll matter。
-
-
-
+<!--more-->
 
 如下：
 ```

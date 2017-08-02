@@ -5,7 +5,8 @@ category : Jekyll
 tagline: "Supporting tagline"
 tags : Jekyll
 ---
-
+# 常用Jekyll & Markdown用法整理
+<!--more-->
 ## Link
 - Link to post (relative to **posted post**)
     {% raw %}
