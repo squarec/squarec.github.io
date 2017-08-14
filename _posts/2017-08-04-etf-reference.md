@@ -7,6 +7,9 @@ tags : ETF
 # 1.ETF綜合
 - [ETFreplay](http://www.etfreplay.com/)  
 [usastock88](http://www.usastock88.com/2010/03/etfetfreplaycom.html)推薦的網站，提供回測的功能[待測試]
+- [ETFdb](http://etfdb.com/)  
+詳細的ETF資料庫，蒐集市面上所有常見的ETF
+
 
 <!--more-->
 # 2. ETF 工具
