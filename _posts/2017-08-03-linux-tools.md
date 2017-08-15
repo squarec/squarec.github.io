@@ -5,9 +5,12 @@ category : Linux
 tags : command
 ---
 
-# 0. 參考網站
-<!--more-->
+* Table of Contents
+{:toc}
 
+<!--# - 參考網站-->
+<!--more-->
+# File Related
 ## - find
   - 依照修改時間搜尋
 ```
@@ -24,3 +27,10 @@ tags : command
     find ./ -mtime +5 # find file modified 5 days before
     find ./ -mtime -5 # find file modified in 5 days
   ```
+
+## - rsync
+  - Only sync cetern file types  
+    Sometimes we need only keep directory hierarchy and only want some certain type.
+```  
+rsync -a --include '*/' --include '*.mp3' --exclude '*' source/ target/
+```
