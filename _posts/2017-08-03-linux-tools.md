@@ -11,7 +11,7 @@ tags : command
 <!--# - 參考網站-->
 <!--more-->
 # File Related
-## - find
+## find
   - 依照修改時間搜尋
 ```
     -mtime 搜尋檔案的修改時間(天)
@@ -28,7 +28,7 @@ tags : command
     find ./ -mtime -5 # find file modified in 5 days
   ```
 
-## - rsync
+## rsync
   - Only sync cetern file types  
     Sometimes we need only keep directory hierarchy and only want some certain type.
 ```  
