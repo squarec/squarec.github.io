@@ -1,0 +1,110 @@
+baseURL = 'https://squarec.github.io/'
+title = "SF's Blog"
+theme = 'PaperMod'
+
+locale = 'zh-tw'
+defaultContentLanguage = 'zh-tw'
+hasCJKLanguage = true          # 讓摘要字數/閱讀時間對中文正確計算
+
+enableRobotsTXT = true
+enableEmoji = true
+summaryLength = 70
+
+# ── 保留 Jekyll 時期的舊網址，避免既有連結失效 ────────────────
+# 舊格式: /:year/:month/:day/:title/   例: /2017/08/27/nginx/
+[permalinks]
+  posts = '/:year/:month/:day/:slug/'
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+# 搜尋功能需要輸出 JSON index
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[markup]
+  [markup.highlight]
+    noClasses = false          # 用 CSS class，語法高亮才會跟著深色模式切換
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
+    tabWidth = 4
+  [markup.goldmark.renderer]
+    unsafe = true              # 允許文章內嵌 HTML
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+
+[params]
+  env = 'production'           # 啟用 Google Analytics / 結構化資料
+  author = 'SF'
+  description = 'Linux、HomeLab、網路技術與投資筆記。Best way to keep knowledge is writing it.'
+  keywords = ['Linux', 'HomeLab', 'ESXi', 'nginx', 'ETF', '投資', 'blog']
+  DateFormat = '2006-01-02'
+  defaultTheme = 'auto'        # 跟隨系統深色/淺色
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowToc = true
+  TocOpen = false
+  hidemeta = false
+  comments = true              # 由 layouts/partials/comments.html 提供 giscus
+
+  [params.homeInfoParams]
+    Title = "Welcome to SF's Blog"
+    Content = "Try to Keep Learning — Linux、HomeLab、網路技術與投資筆記。"
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/squarec'
+  [[params.socialIcons]]
+    name = 'email'
+    url = 'mailto:sfchen@sfchen.com'
+  [[params.socialIcons]]
+    name = 'rss'
+    url = 'index.xml'
+
+  [params.assets]
+    favicon = '/favicon.ico'
+    disableHLJS = true         # 用 Hugo 內建 Chroma，不載外部 highlight.js
+
+  [params.fuseOpts]            # 搜尋參數
+    isCaseSensitive = false
+    shouldSort = true
+    threshold = 0.4
+    minMatchCharLength = 1
+    keys = ['title', 'permalink', 'summary', 'content']
+
+# ── 導覽列 ──────────────────────────────────────────────
+[[menu.main]]
+  identifier = 'archives'
+  name = 'Archives'
+  url = '/archives/'
+  weight = 10
+[[menu.main]]
+  identifier = 'categories'
+  name = 'Categories'
+  url = '/categories/'
+  weight = 20
+[[menu.main]]
+  identifier = 'tags'
+  name = 'Tags'
+  url = '/tags/'
+  weight = 30
+[[menu.main]]
+  identifier = 'search'
+  name = 'Search'
+  url = '/search/'
+  weight = 40
+[[menu.main]]
+  identifier = 'about'
+  name = 'About'
+  url = '/about/'
+  weight = 50
