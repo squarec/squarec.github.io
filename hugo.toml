@@ -10,6 +10,10 @@ enableRobotsTXT = true
 enableEmoji = true
 summaryLength = 70
 
+# Hugo 預設會把路徑轉小寫，這會讓舊網址 /2017/07/26/TD-trascation/ 失效。
+# 關掉後才會完全照 front matter 的 slug 產生路徑。
+disablePathToLower = true
+
 # ── 保留 Jekyll 時期的舊網址，避免既有連結失效 ────────────────
 # 舊格式: /:year/:month/:day/:title/   例: /2017/08/27/nginx/
 [permalinks]
