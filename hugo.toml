@@ -36,7 +36,7 @@ summaryLength = 70
   [markup.goldmark.renderer]
     unsafe = true              # 允許文章內嵌 HTML
   [markup.tableOfContents]
-    startLevel = 2
+    startLevel = 1   # 舊文章多半用 H1 當內文標題，設 2 會讓目錄變空
     endLevel = 4
 
 [params]

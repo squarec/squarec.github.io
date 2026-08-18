@@ -6,7 +6,6 @@ categories: ["Linux"]
 tags: ["command", "Linux"]
 ---
 
-* Table of Contents
 <!--# - 參考網站-->
 <!--more-->
 # File Related
