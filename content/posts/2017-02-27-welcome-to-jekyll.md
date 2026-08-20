@@ -2,7 +2,7 @@
 title: "Welcome to Jekyll!"
 slug: "welcome-to-jekyll"
 date: 2017-02-27T09:00:00+08:00
-categories: ["Jekyll"]
+categories: "Jekyll"
 tags: ["Jekyll"]
 ---
 

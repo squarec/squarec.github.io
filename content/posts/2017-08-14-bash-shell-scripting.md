@@ -2,7 +2,7 @@
 title: "BASH Shell Scripting"
 slug: "bash-shell-scripting"
 date: 2017-08-14T09:00:00+08:00
-categories: ["Linux"]
+categories: "Linux"
 tags: ["Bash"]
 ---
 

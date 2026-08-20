@@ -2,7 +2,7 @@
 title: "Linux 常用指令"
 slug: "linux-tools"
 date: 2017-08-03T09:00:00+08:00
-categories: ["Linux"]
+categories: "Linux"
 tags: ["command", "Linux"]
 ---
 

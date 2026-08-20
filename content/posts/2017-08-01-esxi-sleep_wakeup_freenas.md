@@ -2,7 +2,7 @@
 title: "FreeNAS Sleep 與自動喚醒實作計畫"
 slug: "esxi-sleep_wakeup_freenas"
 date: 2017-08-01T09:00:00+08:00
-categories: ["HomeLab"]
+categories: "HomeLab"
 tags: ["ESXi", "FreeNAS"]
 ---
 

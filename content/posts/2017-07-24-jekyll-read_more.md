@@ -2,7 +2,7 @@
 title: "Jekyll read more plugin"
 slug: "jekyll-read_more"
 date: 2017-07-24T09:00:00+08:00
-categories: ["Jekyll"]
+categories: "Jekyll"
 tags: ["Jekyll"]
 ---
 

@@ -2,7 +2,7 @@
 title: "資產配置"
 slug: "protofolio"
 date: 2017-08-01T09:00:00+08:00
-categories: ["Investment"]
+categories: "Investment"
 tags: ["Investment", "Portfolio"]
 ---
 

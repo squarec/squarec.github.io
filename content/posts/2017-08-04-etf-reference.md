@@ -2,7 +2,7 @@
 title: "ETF 投資相關資料"
 slug: "etf-reference"
 date: 2017-08-04T09:00:00+08:00
-categories: ["Investment"]
+categories: "Investment"
 tags: ["ETF"]
 ---
 

@@ -2,7 +2,7 @@
 title: "股息成長型 ETF"
 slug: "dividended-etf"
 date: 2017-08-04T09:00:00+08:00
-categories: ["Investment"]
+categories: "Investment"
 tags: ["ETF", "Portfolio"]
 ---
 

@@ -2,7 +2,7 @@
 title: "Markdown Syntax with Jekyll"
 slug: "markdown-with-jekyll-usage"
 date: 2017-07-23T09:00:00+08:00
-categories: ["Jekyll"]
+categories: "Jekyll"
 tags: ["Jekyll", "Markdown"]
 ---
 

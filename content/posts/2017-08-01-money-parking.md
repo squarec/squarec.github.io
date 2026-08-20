@@ -2,7 +2,7 @@
 title: "閒置資金短暫停留標的"
 slug: "money-parking"
 date: 2017-08-01T09:00:00+08:00
-categories: ["Investment"]
+categories: "Investment"
 tags: ["Investment", "現金部位"]
 ---
 

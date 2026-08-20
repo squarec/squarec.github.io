@@ -2,7 +2,7 @@
 title: "ESXi Upgrade"
 slug: "esxi-upgrade"
 date: 2017-05-25T09:00:00+08:00
-categories: ["HomeLab"]
+categories: "HomeLab"
 tags: ["Virtualization", "ESXi"]
 ---
 

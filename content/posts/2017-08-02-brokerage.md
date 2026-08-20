@@ -2,7 +2,7 @@
 title: "美國券商"
 slug: "brokerage"
 date: 2017-08-02T09:00:00+08:00
-categories: ["Investment"]
+categories: "Investment"
 tags: ["Investment", "券商"]
 ---
 

@@ -2,7 +2,7 @@
 title: "建立使用 org 格式的 GitHub with Jekyll"
 slug: "org-jekyll-github"
 date: 2017-02-28T09:00:00+08:00
-categories: ["Blog"]
+categories: "Blog"
 tags: ["blog", "org", "github"]
 ---
 

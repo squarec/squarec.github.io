@@ -2,7 +2,7 @@
 title: "網頁加密"
 slug: "https-ssl-tls"
 date: 2017-08-27T09:00:00+08:00
-categories: ["IT"]
+categories: "IT"
 tags: ["Internet", "TLS"]
 ---
 

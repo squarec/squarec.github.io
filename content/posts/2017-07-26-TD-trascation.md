@@ -2,7 +2,7 @@
 title: "TD 匯款方法"
 slug: "TD-trascation"
 date: 2017-07-26T09:00:00+08:00
-categories: ["Investment"]
+categories: "Investment"
 tags: ["Investment", "券商"]
 ---
 

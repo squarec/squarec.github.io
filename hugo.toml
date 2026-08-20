@@ -1,9 +1,9 @@
 baseURL = 'https://squarec.github.io/'
 title = "SF's Blog"
-theme = 'PaperMod'
+theme = 'diary'
 
 locale = 'zh-tw'
-defaultContentLanguage = 'zh-tw'
+defaultContentLanguage = 'zh-hant'   # 決定主題 UI 語言，對應 themes/diary/i18n/zh-hant.yaml
 hasCJKLanguage = true          # 讓摘要字數/閱讀時間對中文正確計算
 
 enableRobotsTXT = true
@@ -26,10 +26,6 @@ disablePathToLower = true
   category = 'categories'
   tag = 'tags'
 
-# 搜尋功能需要輸出 JSON index
-[outputs]
-  home = ['HTML', 'RSS', 'JSON']
-
 [markup]
   [markup.highlight]
     noClasses = false          # 用 CSS class，語法高亮才會跟著深色模式切換
@@ -44,53 +40,57 @@ disablePathToLower = true
     endLevel = 4
 
 [params]
-  env = 'production'           # 啟用 Google Analytics / 結構化資料
-  author = 'SF'
+  subtitle = 'Try to Keep Learning'          # 側欄站名下方那行
   description = 'Linux、HomeLab、網路技術與投資筆記。Best way to keep knowledge is writing it.'
   keywords = ['Linux', 'HomeLab', 'ESXi', 'nginx', 'ETF', '投資', 'blog']
-  DateFormat = '2006-01-02'
-  defaultTheme = 'auto'        # 跟隨系統深色/淺色
-  ShowReadingTime = true
-  ShowShareButtons = false
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = true
-  ShowCodeCopyButtons = true
-  ShowRssButtonInSectionTermList = true
-  ShowToc = true
-  TocOpen = false
-  hidemeta = false
-  comments = true              # 由 layouts/partials/comments.html 提供 giscus
+  favicon = '/favicon.ico'
 
-  [params.homeInfoParams]
-    Title = "Welcome to SF's Blog"
-    Content = "Try to Keep Learning — Linux、HomeLab、網路技術與投資筆記。"
+  enableReadingTime = true
+  enableOpenGraph = true
+  enableTwitterCards = true
+  enableLaTeX = false
+  # 深色模式：diary 預設跟隨系統，右下角可手動切換
+  disableDarkMode = false
+  # 文章目錄（scroll spy）；個別文章可用 front matter 的 toc: false 關掉
+  disableToC = false
 
-  [[params.socialIcons]]
-    name = 'github'
-    url = 'https://github.com/squarec'
-  [[params.socialIcons]]
-    name = 'email'
-    url = 'mailto:sfchen@sfchen.com'
-  [[params.socialIcons]]
-    name = 'rss'
-    url = 'index.xml'
+  # ── 留言 ───────────────────────────────────────────────
+  # giscus（基於 GitHub Discussions，免費、無廣告、無追蹤）
+  # 啟用步驟：
+  #   1. repo 的 Settings → General → Features，勾選 Discussions
+  #   2. 安裝 giscus app: https://github.com/apps/giscus
+  #   3. 到 https://giscus.app 填入 repo，取得 data_repo_id 與 data_category_id
+  #   4. 填進下面的 [params.giscus]，再把 enableGiscus 改成 true
+  enableGiscus = false
+  enableGitalk = false
+  enableUtterances = false
 
-  [params.assets]
-    favicon = '/favicon.ico'
-    disableHLJS = true         # 用 Hugo 內建 Chroma，不載外部 highlight.js
+  [params.giscus]
+    data_repo = 'squarec/squarec.github.io'
+    data_repo_id = ''            # TODO: 從 giscus.app 取得
+    data_category = 'Announcements'
+    data_category_id = ''        # TODO: 從 giscus.app 取得
+    data_mapping = 'pathname'
+    data_strict = '1'
+    data_reactions_enabled = '1'
+    data_emit_metadata = '0'
+    data_input_position = 'bottom'
+    data_theme = 'preferred_color_scheme'
+    data_lang = 'zh-TW'
+    crossorigin = 'anonymous'
 
-  [params.fuseOpts]            # 搜尋參數
-    isCaseSensitive = false
-    shouldSort = true
-    threshold = 0.4
-    minMatchCharLength = 1
-    keys = ['title', 'permalink', 'summary', 'content']
+  # 供 layouts/index.rss.xml 使用（主題原本讀已被 Hugo 移除的 .Site.Author）
+  [params.author]
+    name = 'SF'
+    email = 'sfchen@sfchen.com'
 
 # ── 導覽列 ──────────────────────────────────────────────
+# diary 沒有 PaperMod 的 archives / search 版面：
+#   Archive → /posts/ 區段列表（/archives/ 與 /archive/ 由 content/posts/_index.md 轉址）
 [[menu.main]]
   identifier = 'archives'
-  name = 'Archives'
-  url = '/archives/'
+  name = 'Archive'
+  url = '/posts/'
   weight = 10
 [[menu.main]]
   identifier = 'categories'
@@ -103,12 +103,12 @@ disablePathToLower = true
   url = '/tags/'
   weight = 30
 [[menu.main]]
-  identifier = 'search'
-  name = 'Search'
-  url = '/search/'
-  weight = 40
-[[menu.main]]
   identifier = 'about'
   name = 'About'
   url = '/about/'
+  weight = 40
+[[menu.main]]
+  identifier = 'rss'
+  name = 'RSS Feed'
+  url = '/index.xml'
   weight = 50
