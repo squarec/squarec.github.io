@@ -3,6 +3,8 @@ title: "About"
 url: "/about/"
 summary: "about"
 toc: false
+# 主題的首頁列的是全部 RegularPages，不加這行 About 會混進文章流裡
+hidden: true
 ---
 
 ## 關於我

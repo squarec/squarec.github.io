@@ -102,12 +102,13 @@ disablePathToLower = true
   name = 'Tags'
   url = '/tags/'
   weight = 30
-# 北海道行程是獨立的 repo（squarec/hokkaido-2026-summer），用 GitHub project Pages
-# 發佈在同一個網域底下，不是這個站台的內容，所以只放一個連結過去。
+# 遊記：content/travel/ 底下一個目的地一頁，頁內再連到各自的內容
+# （北海道的行程手冊是獨立 repo squarec/hokkaido-2026-summer，用 project Pages
+#  發佈在同一個網域下，所以是外部連結而不是這裡的頁面）
 [[menu.main]]
-  identifier = 'hokkaido'
-  name = '北海道 2026'
-  url = '/hokkaido-2026-summer/'
+  identifier = 'travel'
+  name = '遊記'
+  url = '/travel/'
   weight = 35
 [[menu.main]]
   identifier = 'about'
